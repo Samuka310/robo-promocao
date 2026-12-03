@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Caça-Promoção PC</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{
+    --bg:#0f1115;--card:#171a21;--card2:#1e222b;--line:#2a2f3a;--txt:#e8eaef;--mut:#9aa1ae;
+    --ok:#2fbf71;--bad:#e5484d;--warn:#f5a524;--acc:#5b8cff;--fire:#ff7a1a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font:14px/1.45 "Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--txt);display:flex;height:100vh;overflow:hidden}
+  a{color:var(--acc)}
+  nav{width:210px;background:#12141a;border-right:1px solid var(--line);display:flex;flex-direction:column;padding:18px 12px;gap:4px;flex-shrink:0}
+  nav h1{font-size:16px;margin:0 8px 18px;display:flex;align-items:center;gap:8px}
+  nav button{all:unset;cursor:pointer;padding:10px 12px;border-radius:8px;color:var(--mut);display:flex;align-items:center;gap:10px}
+  nav button:hover{background:var(--card)}
+  nav button.on{background:var(--card2);color:var(--txt);font-weight:600}
+  nav .sp{flex:1}
+  nav .mini{font-size:12px;color:var(--mut);padding:0 12px}
+  main{flex:1;overflow:auto;min-width:0;padding:26px 32px 60px}
+  h2{margin:0 0 4px;font-size:22px}
+  .sub{color:var(--mut);margin-bottom:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .big-toggle{display:flex;align-items:center;gap:22px}
+  .sw{position:relative;width:86px;height:46px;border-radius:30px;background:#3a3f4b;cursor:pointer;transition:.2s;flex-shrink:0;border:none}
+  .sw::after{content:"";position:absolute;top:5px;left:5px;width:36px;height:36px;border-radius:50%;background:#fff;transition:.2s}
+  .sw.on{background:var(--ok)} .sw.on::after{left:45px}
+  .sw:disabled{opacity:.5;cursor:wait}
+  .state{font-size:22px;font-weight:700}
+  .muted{color:var(--mut)}
+  .btn{background:var(--acc);color:#fff;border:none;border-radius:8px;padding:9px 16px;font:inherit;font-weight:600;cursor:pointer}
+  .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--txt)}
+  .btn:disabled{opacity:.5;cursor:wait}
+  .kpi .l{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+  .kpi .v{font-size:22px;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums}
+  table{width:100%;border-collapse:collapse}
+  .tw{overflow-x:auto}
+  th{text-align:left;color:var(--mut);font-weight:500;font-size:12px;padding:6px 8px;border-bottom:1px solid var(--line)}
+  td{padding:8px;border-bottom:1px solid var(--line);vertical-align:middle}
+  td.num{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+  tr:last-child td{border-bottom:none}
+  .chip{display:inline-block;padding:2px 9px;border-radius:20px;font-size:12px;font-weight:600;white-space:nowrap}
+  .c-ok{background:#163d2a;color:#5be59a}.c-bad{background:#43191b;color:#ff8a8d}.c-warn{background:#43341a;color:#ffc861}.c-fire{background:#45260f;color:#ffa057}.c-mut{background:#262a33;color:var(--mut)}
+  .tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+  .tabs button{background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:30px;padding:8px 16px;font:inherit;cursor:pointer}
+  .tabs button.on{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+  .peca-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  .peca-head h3{margin:0;font-size:18px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:16px}
+  .stat{background:var(--card2);border-radius:10px;padding:10px 12px}
+  .stat .l{font-size:12px;color:var(--mut)} .stat .v{font-size:18px;font-weight:700;font-variant-numeric:tabular-nums}
+  .prod{max-width:38vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .spark{width:100%;height:60px}
+  .runs li{display:flex;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);list-style:none}
+  .runs{padding:0;margin:0}
+  .err{background:#43191b;border:1px solid #6b2427;color:#ffb3b5;padding:10px 14px;border-radius:8px;margin-bottom:16px}
+  input{background:var(--card2);border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:9px 12px;font:inherit;width:100%;margin:4px 0 14px}
+  label{font-weight:600}
+  .empty{color:var(--mut);text-align:center;padding:24px}
+  .hide{display:none}
+  code{background:var(--card2);padding:1px 6px;border-radius:5px}
+</style>
+</head>
+<body>
+<nav>
+  <h1>🛒 Caça-Promoção</h1>
+  <button data-tela="controle" class="on">🔌 Controle</button>
+  <button data-tela="resultados">📊 Resultados</button>
+  <button data-tela="alertas">🔔 Avisos enviados</button>
+  <div class="sp"></div>
+  <button data-tela="config">⚙ Configurar</button>
+  <div class="mini" id="atualiza"></div>
+</nav>
+
+<main>
+  <div id="erro" class="err hide"></div>
+
+  <!-- CONTROLE -->
+  <section id="t-controle">
+    <h2>Controle</h2>
+    <div class="sub">Liga e desliga o robô que roda na nuvem (GitHub), a cada ~10 minutos.</div>
+    <div class="card big-toggle">
+      <button class="sw" id="sw" title="Ligar/desligar"></button>
+      <div>
+        <div class="state" id="estado">…</div>
+        <div class="muted" id="estado-sub">Conectando…</div>
+      </div>
+      <div style="flex:1"></div>
+      <button class="btn" id="rodar">▶ Rodar agora</button>
+    </div>
+    <div class="grid">
+      <div class="card kpi"><div class="l">Última varredura</div><div class="v" id="k-ult">–</div><div class="muted" id="k-ult2"></div></div>
+      <div class="card kpi"><div class="l">Avisos enviados (total)</div><div class="v" id="k-av">–</div></div>
+      <div class="card kpi"><div class="l">Peças monitoradas</div><div class="v" id="k-pc">–</div></div>
+    </div>
+    <div class="card">
+      <b>Últimas execuções</b>
+      <ul class="runs" id="runs"><li class="muted">…</li></ul>
+    </div>
+  </section>
+
+  <!-- RESULTADOS -->
+  <section id="t-resultados" class="hide">
+    <h2>Resultados</h2>
+    <div class="sub" id="res-sub">Os melhores preços encontrados na última varredura, só lojas confiáveis.</div>
+    <div class="tabs" id="tabs"></div>
+    <div id="pecas"></div>
+  </section>
+
+  <!-- ALERTAS -->
+  <section id="t-alertas" class="hide">
+    <h2>Avisos enviados</h2>
+    <div class="sub">Tudo que o robô já mandou pro seu Telegram.</div>
+    <div class="card"><table><thead><tr><th>Quando</th><th>Peça</th><th>Preço</th><th>vs normal</th><th>Loja</th><th>Cupom</th><th></th></tr></thead><tbody id="al"></tbody></table></div>
+  </section>
+
+  <!-- CONFIG -->
+  <section id="t-config" class="hide">
+    <h2>Configurar</h2>
+    <div class="sub">Só precisa fazer uma vez. Fica salvo só neste computador.</div>
+    <div class="card" style="max-width:620px">
+      <label>Repositório no GitHub</label>
+      <input id="cfg-repo" placeholder="seu-usuario/robo-promocao">
+      <label>Chave de acesso do GitHub (token)</label>
+      <input id="cfg-tok" type="password" placeholder="github_pat_...">
+      <div class="muted" style="margin-bottom:14px">Como criar a chave: veja o arquivo COMO_USAR.md, parte "Painel".</div>
+      <button class="btn" id="cfg-salvar">Salvar e conectar</button>
+      <span id="cfg-msg" class="muted" style="margin-left:10px"></span>
+    </div>
+  </section>
+</main>
+
+<script>
+const WF = "robo.yml";
+const brl = v => v == null ? "–" : v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const mem = {};
+const store = { get:k => { try { return localStorage.getItem(k) || ""; } catch { return mem[k] || ""; } },
+                set:(k,v) => { try { localStorage.setItem(k,v); } catch { mem[k] = v; } } };
+const cfg = () => ({repo: store.get("repo"), tok: store.get("tok")});
+let dados = null, abaComp = null;
+
+function quando(iso){
+  if(!iso) return "–";
+  const d = new Date(iso), min = Math.round((Date.now()-d)/60000);
+  const rel = min < 1 ? "agora" : min < 60 ? `há ${min} min` : min < 1440 ? `há ${Math.round(min/60)} h` : `há ${Math.round(min/1440)} dias`;
+  return rel;
+}
+const dataHora = iso => new Date(iso).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"});
+
+async function gh(path, opt={}){
+  const {repo, tok} = cfg();
+  const r = await fetch(`https://api.github.com/repos/${repo}${path}`, {
+    ...opt, headers: {"Authorization": `Bearer ${tok}`, "Accept": opt.accept || "application/vnd.github+json", "X-GitHub-Api-Version":"2022-11-28"}
+  });
+  if(!r.ok && r.status !== 204){
+    const t = await r.text();
+    throw new Error(r.status === 401 ? "Chave do GitHub inválida ou vencida (vá em Configurar)."
+      : r.status === 404 ? "Não achei o repositório ou o robô. Confira o nome em Configurar."
+      : r.status === 403 ? "A chave do GitHub não tem permissão. Ela precisa de 'Actions: Read and write' e 'Contents: Read'."
+      : `GitHub respondeu ${r.status}: ${t.slice(0,150)}`);
+  }
+  return r.status === 204 ? null : (opt.accept ? r.text() : r.json());
+}
+
+function erro(msg){ $("erro").textContent = msg || ""; $("erro").classList.toggle("hide", !msg); }
+
+// ---------- navegação
+document.querySelectorAll("nav button[data-tela]").forEach(b => b.onclick = () => tela(b.dataset.tela));
+function tela(n){
+  document.querySelectorAll("nav button[data-tela]").forEach(b => b.classList.toggle("on", b.dataset.tela === n));
+  ["controle","resultados","alertas","config"].forEach(t => $("t-"+t).classList.toggle("hide", t !== n));
+}
+
+// ---------- controle
+async function carregarControle(){
+  const [wf, runs] = await Promise.all([gh(`/actions/workflows/${WF}`), gh(`/actions/workflows/${WF}/runs?per_page=8`)]);
+  const ligado = wf.state === "active";
+  $("sw").classList.toggle("on", ligado);
+  $("estado").textContent = ligado ? "🟢 Ligado" : "🔴 Desligado";
+  $("estado").style.color = ligado ? "var(--ok)" : "var(--bad)";
+  $("estado-sub").textContent = ligado ? "Procurando promoções a cada ~10 minutos, 24h." : "O robô está pausado e não vai procurar nem avisar.";
+  const lst = runs.workflow_runs || [];
+  $("runs").innerHTML = lst.length ? lst.map(r => {
+    const st = r.status !== "completed" ? '<span class="chip c-warn">rodando…</span>'
+      : r.conclusion === "success" ? '<span class="chip c-ok">ok</span>' : `<span class="chip c-bad">${r.conclusion === "cancelled" ? "cancelado" : "erro"}</span>`;
+    return `<li>${st}<span>${dataHora(r.created_at)}</span><span class="muted">${quando(r.created_at)} · ${r.event === "schedule" ? "automático" : "manual"}</span><span style="flex:1"></span><a href="${r.html_url}" target="_blank">detalhes</a></li>`;
+  }).join("") : '<li class="muted">Nenhuma execução ainda.</li>';
+}
+
+$("sw").onclick = async () => {
+  const ligar = !$("sw").classList.contains("on");
+  if(!ligar && !confirm("Desligar o robô? Ele para de procurar promoções até você ligar de novo.")) return;
+  $("sw").disabled = true;
+  try { await gh(`/actions/workflows/${WF}/${ligar ? "enable" : "disable"}`, {method:"PUT"}); await carregarControle(); erro(); }
+  catch(e){ erro(e.message); }
+  $("sw").disabled = false;
+};
+$("rodar").onclick = async () => {
+  $("rodar").disabled = true; $("rodar").textContent = "Enviando…";
+  try {
+    await gh(`/actions/workflows/${WF}/dispatches`, {method:"POST", body: JSON.stringify({ref:"main"})});
+    $("rodar").textContent = "✔ Iniciado (leva ~1 min)";
+    setTimeout(atualizar, 8000); setTimeout(atualizar, 70000);
+  } catch(e){ erro(e.message); $("rodar").textContent = "▶ Rodar agora"; }
+  setTimeout(() => { $("rodar").disabled = false; $("rodar").textContent = "▶ Rodar agora"; }, 15000);
+};
+
+// ---------- resultados
+function spark(hist){
+  const pts = Object.entries(hist || {}).sort().slice(-30);
+  if(pts.length < 2) return '<div class="muted" style="font-size:12px">O gráfico aparece depois de 2 dias rodando.</div>';
+  const vs = pts.map(p => p[1]), mn = Math.min(...vs), mx = Math.max(...vs), W = 300, H = 60;
+  const xy = vs.map((v,i) => [i/(vs.length-1)*W, H-6-(mx===mn?.5:(v-mn)/(mx-mn))*(H-12)]);
+  return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><polyline fill="none" stroke="var(--acc)" stroke-width="2" points="${xy.map(p=>p.join(",")).join(" ")}"/></svg>
+  <div class="muted" style="font-size:12px;display:flex;justify-content:space-between"><span>${pts[0][0].slice(8,10)}/${pts[0][0].slice(5,7)}</span><span>menor preço por dia · mín ${brl(mn)} · máx ${brl(mx)}</span><span>hoje</span></div>`;
+}
+
+function statusPeca(p){
+  if(p.menor == null) return p.fontes_ok ? '<span class="chip c-mut">nada em loja confiável</span>' : '<span class="chip c-bad">site não respondeu</span>';
+  if(p.teto && p.menor <= p.teto) return '<span class="chip c-ok">✅ abaixo do seu preço!</span>';
+  if(p.normal && p.menor <= p.normal*(1-p.desconto_min/100)) return '<span class="chip c-fire">🔥 abaixo do normal</span>';
+  return `<span class="chip c-warn">falta ${brl(p.menor - p.teto)} pro seu preço</span>`;
+}
+
+function renderResultados(){
+  if(!dados) return;
+  $("res-sub").textContent = `Última varredura: ${dataHora(dados.atualizado_em)} (${quando(dados.atualizado_em)}). Só lojas confiáveis, do mais barato pro mais caro.`;
+  const comps = [...new Set(dados.pecas.map(p => p.componente))];
+  if(!comps.includes(abaComp)) abaComp = comps[0];
+  const icone = c => /placa|gpu|v[ií]deo/i.test(c) ? "🎮" : /mem/i.test(c) ? "🧠" : /ssd|disco|armaz/i.test(c) ? "💾" : "🔧";
+  $("tabs").innerHTML = comps.map(c => `<button class="${c===abaComp?"on":""}" data-c="${esc(c)}">${icone(c)} ${esc(c)}</button>`).join("");
+  $("tabs").querySelectorAll("button").forEach(b => b.onclick = () => { abaComp = b.dataset.c; renderResultados(); });
+
+  $("pecas").innerHTML = dados.pecas.filter(p => p.componente === abaComp).map(p => `
+    <div class="card">
+      <div class="peca-head"><h3>${esc(p.peca)}</h3>${statusPeca(p)}</div>
+      <div class="stats">
+        <div class="stat"><div class="l">Menor preço agora</div><div class="v">${brl(p.menor)}</div></div>
+        <div class="stat"><div class="l">Preço normal (30 dias)</div><div class="v">${p.normal ? brl(p.normal) : '<span class="muted" style="font-size:13px">aprendendo…</span>'}</div></div>
+        <div class="stat"><div class="l">Seu preço máximo</div><div class="v">${brl(p.teto)}</div></div>
+        <div class="stat"><div class="l">Ofertas válidas</div><div class="v">${p.ofertas.length}</div></div>
+      </div>
+      ${spark((dados.historico||{})[p.peca])}
+      ${p.ofertas.length ? `<div class="tw"><table style="margin-top:12px"><thead><tr><th>Preço</th><th></th><th>Produto</th><th>Loja</th><th>Cupom</th><th></th></tr></thead><tbody>
+        ${p.ofertas.map(o => `<tr>
+          <td class="num" style="color:${o.abaixo_teto?"var(--ok)":"inherit"}">${brl(o.preco)}</td>
+          <td>${o.abaixo_teto ? '<span class="chip c-ok">no seu preço</span>' : o.pct_normal >= 10 ? `<span class="chip c-fire">-${o.pct_normal}%</span>` : ""}</td>
+          <td><div class="prod" title="${esc(o.titulo)}">${esc(o.titulo)}</div><div class="muted" style="font-size:12px">${esc(o.fonte)}${o.extra ? " · "+esc(o.extra) : ""}</div></td>
+          <td>${esc(o.loja)}</td>
+          <td>${o.cupom ? `<code>${esc(o.cupom)}</code>` : '<span class="muted">–</span>'}</td>
+          <td><a class="btn ghost" style="padding:5px 12px;text-decoration:none" href="${esc(o.link)}" target="_blank">Abrir</a></td></tr>`).join("")}
+      </tbody></table></div>` : '<div class="empty">Nenhuma oferta válida nesta varredura.</div>'}
+    </div>`).join("");
+}
+
+function renderAlertas(){
+  const al = (dados && dados.alertas) || [];
+  $("al").innerHTML = al.length ? al.map(a => `<tr>
+    <td>${dataHora(a.quando)}</td><td>${esc(a.peca)}<div class="muted" style="font-size:12px">${esc(a.componente)}</div></td>
+    <td class="num">${brl(a.preco)}</td>
+    <td>${a.normal ? `<span class="chip c-fire">-${Math.round((1-a.preco/a.normal)*100)}%</span>` : "–"}</td>
+    <td>${esc(a.loja)}</td><td>${a.cupom ? `<code>${esc(a.cupom)}</code>` : "–"}</td>
+    <td><a href="${esc(a.link)}" target="_blank">Abrir</a></td></tr>`).join("")
+    : '<tr><td colspan="7" class="empty">Nenhum aviso ainda. Quando aparecer preço bom, aparece aqui e no Telegram.</td></tr>';
+}
+
+async function carregarDados(){
+  const txt = await gh(`/contents/dados/resultados.json?ref=main&t=${Date.now()}`, {accept:"application/vnd.github.raw+json"});
+  dados = JSON.parse(txt);
+  $("k-ult").textContent = quando(dados.atualizado_em);
+  $("k-ult2").textContent = dataHora(dados.atualizado_em);
+  $("k-av").textContent = (dados.alertas||[]).length;
+  $("k-pc").textContent = dados.pecas.length;
+  renderResultados(); renderAlertas();
+}
+
+async function atualizar(){
+  const {repo, tok} = cfg();
+  if(!repo || !tok){ tela("config"); erro("Primeiro configure o repositório e a chave do GitHub."); return; }
+  try { await Promise.all([carregarControle(), carregarDados()]); erro(); $("atualiza").textContent = "Atualizado " + new Date().toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"}); }
+  catch(e){ erro(e.message); }
+}
+
+// ---------- config
+$("cfg-repo").value = cfg().repo;
+$("cfg-salvar").onclick = async () => {
+  store.set("repo", $("cfg-repo").value.trim().replace(/^https?:\/\/github\.com\//,"").replace(/\/$/,""));
+  if($("cfg-tok").value.trim()) store.set("tok", $("cfg-tok").value.trim());
+  $("cfg-tok").value = "";
+  $("cfg-msg").textContent = "Conectando…";
+  await atualizar();
+  $("cfg-msg").textContent = $("erro").classList.contains("hide") ? "✔ Conectado!" : "Não conectou, veja o erro acima.";
+  if($("erro").classList.contains("hide")) setTimeout(() => tela("controle"), 800);
+};
+
+atualizar();
+setInterval(atualizar, 60000);
+</script>
+</body>
+</html>
