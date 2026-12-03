@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T17:40-03:00",
+ "atualizado_em": "2026-12-03T17:46-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": null,
    "menor": 4299.99,
-   "total_encontrado": 35,
+   "total_encontrado": 130,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -53,7 +53,7 @@
    "desconto_min": 10.0,
    "normal": null,
    "menor": 449.99,
-   "total_encontrado": 100,
+   "total_encontrado": 195,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -209,17 +209,6 @@
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
      "pct_normal": null
-    },
-    {
-     "titulo": "Memória Ram Kingston Fury Beast RGB, 8GB, DDR4, 3200MHz, Para Desktop/gamers, Kf432c16bb2a/8",
-     "preco": 884.99,
-     "loja": "Kabum (vendido por TERABYTE)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/538588",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": null
     }
    ]
   },
@@ -230,7 +219,7 @@
    "desconto_min": 10.0,
    "normal": null,
    "menor": 939.99,
-   "total_encontrado": 100,
+   "total_encontrado": 195,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -406,21 +395,10 @@
    "teto": 600.0,
    "desconto_min": 10.0,
    "normal": null,
-   "menor": 663.99,
-   "total_encontrado": 100,
+   "menor": 799.99,
+   "total_encontrado": 195,
    "fontes_ok": true,
    "ofertas": [
-    {
-     "titulo": "SSD Kingston Nv3 500 Gb Nvme M.2 2280 Leitura 5000mb/s Gravação 6000mb/s- Snv3s/500g",
-     "preco": 663.99,
-     "loja": "Kabum (vendido por TERABYTE)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/632571",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": null
-    },
     {
      "titulo": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 3000 MB/s, Azul - SNV3S/500G",
      "preco": 799.99,
