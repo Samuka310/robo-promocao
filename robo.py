@@ -69,6 +69,8 @@ def baixar(url):
             if r.status_code == 200:
                 return r.text
             print(f"  ! {url} respondeu {r.status_code}")
+            if r.status_code in (403, 404, 410):
+                return None
         except Exception as e:
             print(f"  ! erro em {url}: {e}")
         time.sleep(3)
@@ -103,6 +105,13 @@ def ler_config():
     for linha in wb["Lojas"].iter_rows(min_row=2, values_only=True):
         if linha and linha[0] and normalizar(linha[1] if len(linha) > 1 else "sim") in ("sim", "s", "x", "1"):
             lojas.append(normalizar(linha[0]))
+
+    global CANAIS
+    CANAIS = []
+    if "Canais" in wb.sheetnames:
+        for linha in wb["Canais"].iter_rows(min_row=2, values_only=True):
+            if linha and linha[0] and normalizar(linha[2] if len(linha) > 2 else "sim") in ("sim", "s", "x", "1"):
+                CANAIS.append((str(linha[0]).strip().lstrip("@"), str(linha[1] or "").strip()))
     return pecas, lojas
 
 
@@ -179,10 +188,17 @@ def _achar_ofertas(obj, saida):
             _achar_ofertas(x, saida)
 
 
+PELANDO_BLOQUEADO = False
+
+
 def buscar_pelando(peca):
+    global PELANDO_BLOQUEADO
+    if PELANDO_BLOQUEADO:
+        return []
     termo = re.sub(r"\s+", "-", normalizar(peca["busca"]))
     pagina = baixar(f"https://www.pelando.com.br/busca/{quote(termo)}")
     if not pagina:
+        PELANDO_BLOQUEADO = True  # bloqueou: não tenta de novo nesta rodada
         return []
     ofertas = []
     for props in re.findall(r'<astro-island[^>]*?props="([^"]*)"', pagina):
@@ -221,7 +237,100 @@ def buscar_pelando(peca):
     return achados
 
 
-FONTES = [buscar_kabum, buscar_pelando]
+# ---- canais públicos de promoção do Telegram (t.me/s/canal)
+CANAIS = []
+_CACHE_CANAIS = None
+LOJAS_CONHECIDAS = [
+    ("kabum", "KaBuM"), ("pichau", "Pichau"), ("terabyte", "Terabyte"),
+    ("amazon", "Amazon"), ("amzn", "Amazon"), ("mercadolivre", "Mercado Livre"),
+    ("mercado livre", "Mercado Livre"), ("meli.la", "Mercado Livre"),
+    ("magazineluiza", "Magazine Luiza"), ("magalu", "Magazine Luiza"),
+    ("fastshop", "Fast Shop"), ("casasbahia", "Casas Bahia"), ("casas bahia", "Casas Bahia"),
+    ("inpower", "Inpower"), ("aliexpress", "AliExpress"), ("shopee", "Shopee"),
+]
+
+
+def _preco_br(txt):
+    txt = txt.strip().rstrip(".,")
+    if "," in txt:
+        txt = txt.replace(".", "").replace(",", ".")
+    elif re.fullmatch(r"\d{1,3}(\.\d{3})+", txt):
+        txt = txt.replace(".", "")
+    return float(txt)
+
+
+def _ler_post(texto, loja_padrao):
+    linhas = [l.strip() for l in texto.splitlines() if l.strip()]
+    # texto do produto = linhas sem preço e sem link; título = a maior delas
+    antes = [l for l in linhas if "R$" not in l and "http" not in l]
+    enfeite = re.compile(r"oferta|aproveit|corre|tempo limitado|cupo|estoque|madrugada|grupo|"
+                         r"clique|publi|frete|moedas|parcel|sem juros|loja", re.I)
+    candidatos = [l for l in antes if not enfeite.search(l) and len(l.split()) >= 3]
+    titulo = max(candidatos, key=len) if candidatos else (antes or linhas or [""])[0]
+    produto = " ".join(candidatos) or titulo
+    preco = None
+    for l in linhas:
+        if re.search(r"\bde:|parcelad|\d+x de", l, re.I):
+            continue
+        m = re.search(r"R\$\s?([\d.]+(?:,\d{2})?)", l)
+        if m:
+            preco = _preco_br(m.group(1))
+            break
+    cupom = ""
+    m = re.search(r"cupo[mn]s?\s*:?\s*([A-Z0-9][A-Z0-9_-]{3,})", texto, re.I)
+    if m:
+        cupom = m.group(1)
+    m = re.search(r"loja\s*:\s*#?([\w ]+)", texto, re.I)
+    loja = m.group(1).strip() if m else ""
+    if not loja:
+        t = normalizar(texto)
+        loja = next((nome for chave, nome in LOJAS_CONHECIDAS if chave in t), loja_padrao or "")
+    link = (re.findall(r"https?://\S+", texto) or [""])[0]
+    return titulo, produto, preco, cupom, loja, link
+
+
+def _ler_canais():
+    global _CACHE_CANAIS
+    if _CACHE_CANAIS is not None:
+        return _CACHE_CANAIS
+    _CACHE_CANAIS = []
+    limite = datetime.now(timezone.utc) - timedelta(days=2)
+    for canal, loja_padrao in CANAIS:
+        pagina = baixar(f"https://t.me/s/{canal}")
+        if not pagina:
+            continue
+        for bloco in pagina.split('data-post="')[1:]:
+            pid = bloco.split('"', 1)[0]
+            m = re.search(r'tgme_widget_message_text[^>]*>(.*?)</div>', bloco, re.S)
+            if not m:
+                continue
+            texto = re.sub(r"<br\s*/?>", chr(10), m.group(1))
+            texto = re.sub(r'<a [^>]*href="([^"]+)"[^>]*>.*?</a>', r" \1 ", texto, flags=re.S)
+            texto = html.unescape(re.sub(r"<[^>]+>", "", texto))
+            d = re.search(r'<time datetime="([^"]+)"', bloco)
+            try:
+                if d and datetime.fromisoformat(d.group(1)) < limite:
+                    continue
+            except Exception:
+                pass
+            titulo, produto, preco, cupom, loja, link = _ler_post(texto, loja_padrao)
+            if not preco:
+                continue
+            _CACHE_CANAIS.append({
+                "id": f"tg-{pid}", "fonte": f"Telegram @{canal}", "titulo": titulo,
+                "texto": produto, "loja": loja or "?", "vendedor": loja, "preco": preco,
+                "cupom": cupom, "extra": "", "link": link or f"https://t.me/{pid}",
+            })
+        time.sleep(1)
+    print(f"  ({len(_CACHE_CANAIS)} posts recentes lidos dos canais do Telegram)")
+    return _CACHE_CANAIS
+
+
+def buscar_telegram(peca):
+    return [dict(p) for p in _ler_canais()]
+
+
+FONTES = [buscar_kabum, buscar_pelando, buscar_telegram]
 
 
 # ---------------------------------------------------------------- preço normal
@@ -311,7 +420,7 @@ def varrer(seco=False):
                 print(f"  ! {fonte.__name__} falhou: {e}")
             time.sleep(2)
 
-        bons = [i for i in itens if peca_bate(peca, i["titulo"]) and loja_confiavel(i["vendedor"], lojas)]
+        bons = [i for i in itens if peca_bate(peca, i.get("texto") or i["titulo"]) and loja_confiavel(i["vendedor"], lojas)]
         print(f"  {len(itens)} resultados, {len(bons)} são a peça certa em loja confiável")
         bloco = {
             "peca": peca["nome"], "componente": peca["componente"], "teto": peca["teto"],

@@ -43,6 +43,9 @@ AJUDA = [
     "",
     "ABA LOJAS: só avisa ofertas dessas lojas com 'Sim'. Mude pra 'Não' para bloquear.",
     "",
+    "ABA CANAIS: canais públicos de promoção do Telegram que o robô lê (o nome depois de t.me/).",
+    "     Pra adicionar um canal, ponha o nome dele e Ativo = Sim. O canal precisa ser público.",
+    "",
     "Sem acento e maiúsculas: o robô ignora acentos e maiúsculas, escreva como quiser.",
     "Depois de mudar: salve e suba o arquivo no GitHub (veja COMO_USAR.md).",
 ]
@@ -79,6 +82,15 @@ for linha in LOJAS:
 dv2 = DataValidation(type="list", formula1='"Sim,Não"')
 wl.add_data_validation(dv2)
 dv2.add("B2:B100")
+
+wc = wb.create_sheet("Canais")
+cabecalho(wc, ["Canal do Telegram (@)", "Loja (se o canal for de uma loja só)", "Ativo"], [26, 34, 10])
+for linha in [["pichauofertas", "Pichau", "Sim"], ["promobit", "", "Sim"], ["hardmob_promo", "", "Sim"],
+              ["nerdofertas", "", "Sim"], ["ofertasgamer", "", "Sim"], ["cuponomia", "", "Sim"]]:
+    wc.append(linha)
+dv3 = DataValidation(type="list", formula1='"Sim,Não"')
+wc.add_data_validation(dv3)
+dv3.add("C2:C100")
 
 wa = wb.create_sheet("Ajuda")
 wa.column_dimensions["A"].width = 110
