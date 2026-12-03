@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T17:23-03:00",
+ "atualizado_em": "2026-12-03T17:40-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -53,7 +53,7 @@
    "desconto_min": 10.0,
    "normal": null,
    "menor": 449.99,
-   "total_encontrado": 101,
+   "total_encontrado": 100,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -64,17 +64,6 @@
      "cupom": "",
      "link": "https://www.kabum.com.br/produto/548584",
      "extra": "Oferta relâmpago",
-     "abaixo_teto": false,
-     "pct_normal": null
-    },
-    {
-     "titulo": "Memória RAM DDR4 3200MHz 8GB Adata XPG RGB",
-     "preco": 521.0,
-     "loja": "Mercado Livre",
-     "fonte": "Pelando",
-     "cupom": "",
-     "link": "https://www.mercadolivre.com.br/memoria-ram-para-pc-ddr4-3200mhz-cl16-8gb-1x8gb-adata-xpg-spectrix-d35g-ax4u32008g16a-sbkd35g-u-dimm-gamer-rgb/p/MLB32947978",
-     "extra": "🌡 -278° no Pelando",
      "abaixo_teto": false,
      "pct_normal": null
     },
@@ -218,6 +207,17 @@
      "cupom": "",
      "link": "https://www.kabum.com.br/produto/480538",
      "extra": "Oferta relâmpago",
+     "abaixo_teto": false,
+     "pct_normal": null
+    },
+    {
+     "titulo": "Memória Ram Kingston Fury Beast RGB, 8GB, DDR4, 3200MHz, Para Desktop/gamers, Kf432c16bb2a/8",
+     "preco": 884.99,
+     "loja": "Kabum (vendido por TERABYTE)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/538588",
+     "extra": "",
      "abaixo_teto": false,
      "pct_normal": null
     }
@@ -407,7 +407,7 @@
    "desconto_min": 10.0,
    "normal": null,
    "menor": 663.99,
-   "total_encontrado": 101,
+   "total_encontrado": 100,
    "fontes_ok": true,
    "ofertas": [
     {
