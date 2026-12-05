@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T23:01-03:00",
+ "atualizado_em": "2026-12-05T07:39-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -7,21 +7,10 @@
    "teto": 4000.0,
    "desconto_min": 10.0,
    "normal": null,
-   "menor": 4199.0,
-   "total_encontrado": 116,
+   "menor": 4999.99,
+   "total_encontrado": 114,
    "fontes_ok": true,
    "ofertas": [
-    {
-     "titulo": "➡️ GPU Asus Radeon RX 9060 XT Prime OC 16GB GDDR6",
-     "preco": 4199.0,
-     "loja": "Terabyte",
-     "fonte": "Telegram @nerdofertas",
-     "cupom": "https",
-     "link": "https://ofertou.ai/k7iq-Terabyte",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": null
-    },
     {
      "titulo": "Placa de Vídeo ASUS Prime RX 9060 XT OC Edition AMD Radeon, 16GB, GDDR6 - 90YV0LF1-M0AA00",
      "preco": 4999.99,
@@ -42,7 +31,7 @@
    "desconto_min": 10.0,
    "normal": null,
    "menor": 299.0,
-   "total_encontrado": 183,
+   "total_encontrado": 181,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -219,7 +208,7 @@
    "desconto_min": 10.0,
    "normal": null,
    "menor": 989.99,
-   "total_encontrado": 183,
+   "total_encontrado": 181,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -300,17 +289,6 @@
      "pct_normal": null
     },
     {
-     "titulo": "Memória RAM XPG Gammix D35, 16GB, 3200MHz, DDR4, CL16, Preto - AX4U320016G16A-SBKD35",
-     "preco": 1088.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/474941",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": null
-    },
-    {
      "titulo": "Memória RAM Husky Impulse, 16GB, 3200MHz, DDR4, CL22, Preto - HRM001163222PT",
      "preco": 1109.99,
      "loja": "Kabum (vendido por KaBuM!)",
@@ -386,6 +364,17 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": null
+    },
+    {
+     "titulo": "Memória RAM Corsair Vengeance RGB RS, 16GB, 3200MHz, DDR4, CL16, Preto - CMG16GX4M1E3200C16",
+     "preco": 1359.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/382745",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": null
     }
    ]
   },
@@ -396,7 +385,7 @@
    "desconto_min": 10.0,
    "normal": null,
    "menor": 591.99,
-   "total_encontrado": 183,
+   "total_encontrado": 181,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -505,19 +494,23 @@
  "historico": {
   "RX 9060 XT 16GB": {
    "2026-12-03": 4299.99,
-   "2026-12-04": 4199.0
+   "2026-12-04": 4199.0,
+   "2026-12-05": 4999.99
   },
   "RAM 8GB DDR4": {
    "2026-12-03": 449.99,
-   "2026-12-04": 299.0
+   "2026-12-04": 299.0,
+   "2026-12-05": 299.0
   },
   "RAM 16GB DDR4": {
    "2026-12-03": 939.99,
-   "2026-12-04": 939.99
+   "2026-12-04": 939.99,
+   "2026-12-05": 989.99
   },
   "SSD 500GB": {
    "2026-12-03": 663.99,
-   "2026-12-04": 591.99
+   "2026-12-04": 591.99,
+   "2026-12-05": 591.99
   }
  }
 }
