@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06T14:30-03:00",
+ "atualizado_em": "2026-12-06T20:38-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -7,20 +7,20 @@
    "teto": 4000.0,
    "desconto_min": 10.0,
    "normal": 4299.99,
-   "menor": 4999.99,
-   "total_encontrado": 119,
+   "menor": 6243.04,
+   "total_encontrado": 112,
    "fontes_ok": true,
    "ofertas": [
     {
      "titulo": "Placa de Vídeo ASUS Prime RX 9060 XT OC Edition AMD Radeon, 16GB, GDDR6 - 90YV0LF1-M0AA00",
-     "preco": 4999.99,
+     "preco": 6243.04,
      "loja": "Kabum (vendido por KaBuM!)",
      "fonte": "Kabum",
      "cupom": "",
      "link": "https://www.kabum.com.br/produto/1085941",
-     "extra": "Oferta relâmpago",
+     "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -16.3
+     "pct_normal": -45.2
     }
    ]
   },
@@ -31,7 +31,7 @@
    "desconto_min": 10.0,
    "normal": 299.0,
    "menor": 257.0,
-   "total_encontrado": 187,
+   "total_encontrado": 180,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -88,6 +88,17 @@
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
      "pct_normal": -83.9
+    },
+    {
+     "titulo": "Memoria Corsair Vengeance RGB RS, 8GB (1x8GB), DDR4, 3200MHz, C16, Preta",
+     "preco": 609.99,
+     "loja": "Pichau",
+     "fonte": "Telegram @pichauofertas",
+     "cupom": "",
+     "link": "https://pruuu.me/4AlLKqg",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -104.0
     },
     {
      "titulo": "Memória RAM Kingston Fury Beast, 8GB, 3200MHz, DDR4, CL16, Preto - KF432C16BB/8",
@@ -187,17 +198,6 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -150.8
-    },
-    {
-     "titulo": "Memória RAM Corsair Vengeance LPX, 8GB, 3200MHz, DDR4, CL16, Preta - CMK8GX4M1E3200C16",
-     "preco": 799.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/229176",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -167.6
     }
    ]
   },
@@ -208,7 +208,7 @@
    "desconto_min": 10.0,
    "normal": 939.99,
    "menor": 989.99,
-   "total_encontrado": 187,
+   "total_encontrado": 180,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -289,17 +289,6 @@
      "pct_normal": -14.9
     },
     {
-     "titulo": "Memória RAM XPG Gammix D35, 16GB, 3200MHz, DDR4, CL16, Preto - AX4U320016G16A-SBKD35",
-     "preco": 1088.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/474941",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -15.9
-    },
-    {
      "titulo": "Memória RAM Husky Impulse, 16GB, 3200MHz, DDR4, CL22, Preto - HRM001163222PT",
      "preco": 1109.99,
      "loja": "Kabum (vendido por KaBuM!)",
@@ -375,6 +364,17 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -41.2
+    },
+    {
+     "titulo": "Memória RAM Corsair Vengeance LPX, 16GB, 3200MHz, DDR4, CL16, Preto - CMK16GX4M1E3200C16",
+     "preco": 1359.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/583182",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -44.7
     }
    ]
   },
@@ -385,7 +385,7 @@
    "desconto_min": 10.0,
    "normal": 591.99,
    "menor": 591.99,
-   "total_encontrado": 187,
+   "total_encontrado": 180,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -420,6 +420,17 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -35.1
+    },
+    {
+     "titulo": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe, Leitura 6600 MB/s, Gravacao 5600 MB/s",
+     "preco": 829.99,
+     "loja": "Pichau",
+     "fonte": "Telegram @pichauofertas",
+     "cupom": "",
+     "link": "https://pruuu.me/4A1AGxs",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -40.2
     },
     {
      "titulo": "SSD SanDisk 320, 500GB, 2.5\", SATA III, Leitura: 545 MB/s, Preto - SDSS31500GBB-000G0",
