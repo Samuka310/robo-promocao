@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T01:40-03:00",
+ "atualizado_em": "2026-12-07T13:24-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -7,20 +7,20 @@
    "teto": 4000.0,
    "desconto_min": 10.0,
    "normal": 4649.99,
-   "menor": 6243.04,
-   "total_encontrado": 122,
+   "menor": 4999.99,
+   "total_encontrado": 119,
    "fontes_ok": true,
    "ofertas": [
     {
      "titulo": "Placa de Vídeo ASUS Prime RX 9060 XT OC Edition AMD Radeon, 16GB, GDDR6 - 90YV0LF1-M0AA00",
-     "preco": 6243.04,
+     "preco": 4999.99,
      "loja": "Kabum (vendido por KaBuM!)",
      "fonte": "Kabum",
      "cupom": "",
      "link": "https://www.kabum.com.br/produto/1085941",
-     "extra": "",
+     "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -34.3
+     "pct_normal": -7.5
     }
    ]
   },
@@ -31,7 +31,7 @@
    "desconto_min": 10.0,
    "normal": 299.0,
    "menor": 449.99,
-   "total_encontrado": 190,
+   "total_encontrado": 189,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -208,7 +208,7 @@
    "desconto_min": 10.0,
    "normal": 964.99,
    "menor": 989.99,
-   "total_encontrado": 190,
+   "total_encontrado": 189,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -385,7 +385,7 @@
    "desconto_min": 10.0,
    "normal": 591.99,
    "menor": 591.99,
-   "total_encontrado": 190,
+   "total_encontrado": 189,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -409,6 +409,17 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -12.2
+    },
+    {
+     "titulo": "SSD Pichau Odyssey, 512GB, M.2 2280, PCIe NVMe 3.0, Leitura 3500MB/s, Gravação 1300MB/s",
+     "preco": 749.99,
+     "loja": "Pichau",
+     "fonte": "Telegram @pichauofertas",
+     "cupom": "",
+     "link": "https://pruuu.me/4B5kXyy",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -26.7
     },
     {
      "titulo": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 3000 MB/s, Azul - SNV3S/500G",
@@ -508,7 +519,7 @@
    "2026-12-04": 4199.0,
    "2026-12-05": 4999.99,
    "2026-12-06": 4999.99,
-   "2026-12-07": 6243.04
+   "2026-12-07": 4999.99
   },
   "RAM 8GB DDR4": {
    "2026-12-03": 449.99,
