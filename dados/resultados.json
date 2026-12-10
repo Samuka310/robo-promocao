@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T02:57-03:00",
+ "atualizado_em": "2026-12-10T19:25-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -7,10 +7,21 @@
    "teto": 4000.0,
    "desconto_min": 10.0,
    "normal": 4599.99,
-   "menor": 4649.99,
-   "total_encontrado": 110,
+   "menor": 4399.99,
+   "total_encontrado": 124,
    "fontes_ok": true,
    "ofertas": [
+    {
+     "titulo": "Placa De Vídeo Asus Amd Radeon Rx 9060 Xt Dual, 16gb, Gddr6, Fsr, Ray Tracing, 90yv0lg2-m0na00",
+     "preco": 4399.99,
+     "loja": "Kabum (vendido por TERABYTE)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/989003",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": 4.3
+    },
     {
      "titulo": "Placa de Vídeo ASRock RX 9060 XT CL 16GO AMD Radeon, 16GB, GDDR6, 128bits, OpenGL 4.6, RDNA 4 - RX9060XT CL 16GO",
      "preco": 4649.99,
@@ -41,10 +52,32 @@
    "teto": 420.0,
    "desconto_min": 10.0,
    "normal": 449.99,
-   "menor": 449.99,
-   "total_encontrado": 179,
+   "menor": 347.0,
+   "total_encontrado": 189,
    "fontes_ok": true,
    "ofertas": [
+    {
+     "titulo": "➡️ Memória Desktop Gamer Adata XPG Spectrix D35G RGB, 8GB, DDR4, 3200MHz, AX4U32008G16A-SWHD35G Branca",
+     "preco": 347.0,
+     "loja": "Amazon",
+     "fonte": "Telegram @promobit",
+     "cupom": "https",
+     "link": "https://link.amazon/B0huVcqdy",
+     "extra": "",
+     "abaixo_teto": true,
+     "pct_normal": 22.9
+    },
+    {
+     "titulo": "Memória Desktop Gamer Adata XPG Spectrix D35G RGB, 8GB, DDR4, 3200MHz, AX4U32008G16A-SWHD35G Branca",
+     "preco": 347.0,
+     "loja": "Amazon",
+     "fonte": "Telegram @ofertasgamer",
+     "cupom": "",
+     "link": "https://link.amazon/B0dvPoNuO",
+     "extra": "",
+     "abaixo_teto": true,
+     "pct_normal": 22.9
+    },
     {
      "titulo": "Memória RAM Lexar 8GB, 3200MHz, DDR4, CL22, Preto - LD4AU008G-B3200GSST",
      "preco": 449.99,
@@ -145,17 +178,6 @@
      "pct_normal": -55.6
     },
     {
-     "titulo": "Memória RAM Corsair Vengeance LPX, 8GB, 3000MHz, DDR4, CL16 - CMK8GX4M1D3000C16",
-     "preco": 699.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/108726",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -55.6
-    },
-    {
      "titulo": "Memória RAM Corsair Vengeance LPX, 8GB, 3200MHz, DDR4, CL16, Preto - CMK8GX4M1Z3200C16",
      "preco": 749.99,
      "loja": "Kabum (vendido por KaBuM!)",
@@ -198,17 +220,6 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -95.5
-    },
-    {
-     "titulo": "Memória Ram Kingston Fury Beast RGB, 8GB, DDR4, 3200MHz, Para Desktop/gamers, Kf432c16bb2a/8",
-     "preco": 924.99,
-     "loja": "Kabum (vendido por TERABYTE)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/538588",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -105.6
     }
    ]
   },
@@ -219,7 +230,7 @@
    "desconto_min": 10.0,
    "normal": 939.99,
    "menor": 989.99,
-   "total_encontrado": 179,
+   "total_encontrado": 189,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -395,21 +406,10 @@
    "teto": 600.0,
    "desconto_min": 10.0,
    "normal": 591.99,
-   "menor": 679.99,
-   "total_encontrado": 179,
+   "menor": 799.99,
+   "total_encontrado": 189,
    "fontes_ok": true,
    "ofertas": [
-    {
-     "titulo": "SSD Mancer Alastore A3, 512GB, M.2 2280, PCIe NVMe, Leitura 3000MB/s, Gravação 2500MB/s",
-     "preco": 679.99,
-     "loja": "Pichau",
-     "fonte": "Telegram @pichauofertas",
-     "cupom": "",
-     "link": "https://pruuu.me/4l23BOn",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -14.9
-    },
     {
      "titulo": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 3000 MB/s, Azul - SNV3S/500G",
      "preco": 799.99,
@@ -500,7 +500,7 @@
    "2026-12-07": 4999.99,
    "2026-12-08": 3599.0,
    "2026-12-09": 4599.99,
-   "2026-12-10": 4649.99
+   "2026-12-10": 4399.99
   },
   "RAM 8GB DDR4": {
    "2026-12-03": 449.99,
@@ -510,7 +510,7 @@
    "2026-12-07": 449.99,
    "2026-12-08": 449.99,
    "2026-12-09": 449.99,
-   "2026-12-10": 449.99
+   "2026-12-10": 347.0
   },
   "RAM 16GB DDR4": {
    "2026-12-03": 939.99,
