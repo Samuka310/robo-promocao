@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-13T05:36-03:00",
+ "atualizado_em": "2026-12-13T21:09-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4499.99,
    "menor": 4799.99,
-   "total_encontrado": 126,
+   "total_encontrado": 131,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -42,7 +42,7 @@
    "desconto_min": 10.0,
    "normal": 398.495,
    "menor": 449.99,
-   "total_encontrado": 193,
+   "total_encontrado": 198,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -77,6 +77,17 @@
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
      "pct_normal": -58.1
+    },
+    {
+     "titulo": "Memoria Corsair Vengeance RGB RS, 8GB (1x8GB), DDR4, 3200MHz, C16, Preta",
+     "preco": 639.99,
+     "loja": "Pichau",
+     "fonte": "Telegram @pichauofertas",
+     "cupom": "",
+     "link": "https://pruuu.me/4jzuKqM",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -60.6
     },
     {
      "titulo": "Memória RAM Adata XPG, 8GB, 2666MHz, DDR4, CL19, Verde - AD4U26668G19-SGN",
@@ -207,20 +218,20 @@
    "teto": 850.0,
    "desconto_min": 10.0,
    "normal": 964.99,
-   "menor": 875.99,
-   "total_encontrado": 193,
+   "menor": 899.99,
+   "total_encontrado": 198,
    "fontes_ok": true,
    "ofertas": [
     {
-     "titulo": "Memoria Mancer Dantalion L, 16GB (1x16GB), DDR4, 2666MHz, C19",
-     "preco": 875.99,
+     "titulo": "Memoria Mancer Lumina, RGB, 16GB (1X16GB), DDR4, 3200MHZ, C19, Preto",
+     "preco": 899.99,
      "loja": "Pichau",
      "fonte": "Telegram @pichauofertas",
      "cupom": "",
-     "link": "https://pruuu.me/4tQQMZA",
+     "link": "https://pruuu.me/4BqiQp9",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": 9.2
+     "pct_normal": 6.7
     },
     {
      "titulo": "Memória RAM Patriot Viper Elite II, 16GB, 3200MHz, DDR4, CL18, Vermelho e Preto - PVE2416G320C8",
@@ -333,17 +344,6 @@
      "pct_normal": -17.1
     },
     {
-     "titulo": "Memória RAM XPG Spectrix D35G, RGB, 16GB, 3200MHz, DDR4, CL16, Branco - AX4U320016G16A-SWHD35G",
-     "preco": 1172.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/477150",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -21.6
-    },
-    {
      "titulo": "Memória RAM PCYes RGB, 16GB, 3200MHz, DDR4, CL16, UDIMM, Branco - PM163200D4WR",
      "preco": 1199.99,
      "loja": "Kabum (vendido por KaBuM!)",
@@ -375,6 +375,17 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -42.0
+    },
+    {
+     "titulo": "Memória RAM Corsair Vengeance RGB PRO SL, 16GB (2x8GB), 3200MHz, DDR4, CL16, Preto - CMH16GX4M2E3200C16",
+     "preco": 1499.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/382752",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -55.4
     }
    ]
   },
@@ -385,7 +396,7 @@
    "desconto_min": 10.0,
    "normal": 627.99,
    "menor": 859.99,
-   "total_encontrado": 193,
+   "total_encontrado": 198,
    "fontes_ok": true,
    "ofertas": [
     {
