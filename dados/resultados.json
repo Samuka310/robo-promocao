@@ -1,14 +1,14 @@
 {
- "atualizado_em": "2026-12-13T21:09-03:00",
+ "atualizado_em": "2026-12-14T11:14-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
    "componente": "Placa de vídeo",
    "teto": 4000.0,
    "desconto_min": 10.0,
-   "normal": 4499.99,
+   "normal": 4599.99,
    "menor": 4799.99,
-   "total_encontrado": 131,
+   "total_encontrado": 119,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -20,18 +20,18 @@
      "link": "https://www.kabum.com.br/produto/779095",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -6.7
+     "pct_normal": -4.3
     },
     {
      "titulo": "Placa de Vídeo ASUS Prime RX 9060 XT OC Edition AMD Radeon, 16GB, GDDR6 - 90YV0LF1-M0AA00",
-     "preco": 7999.99,
+     "preco": 5499.99,
      "loja": "Kabum (vendido por KaBuM!)",
      "fonte": "Kabum",
      "cupom": "",
      "link": "https://www.kabum.com.br/produto/1085941",
-     "extra": "",
+     "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -77.8
+     "pct_normal": -19.6
     }
    ]
   },
@@ -40,9 +40,9 @@
    "componente": "Memória RAM",
    "teto": 420.0,
    "desconto_min": 10.0,
-   "normal": 398.495,
+   "normal": 449.99,
    "menor": 449.99,
-   "total_encontrado": 198,
+   "total_encontrado": 186,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -54,7 +54,7 @@
      "link": "https://www.kabum.com.br/produto/548584",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -12.9
+     "pct_normal": 0.0
     },
     {
      "titulo": "Memória RAM PCYes, 8GB, 3200MHz, DDR4, CL22, UDIMM, Preto - PM083200D4",
@@ -65,7 +65,7 @@
      "link": "https://www.kabum.com.br/produto/1078534",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -38.0
+     "pct_normal": -22.2
     },
     {
      "titulo": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
@@ -76,7 +76,7 @@
      "link": "https://www.kabum.com.br/produto/922165",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -58.1
+     "pct_normal": -40.0
     },
     {
      "titulo": "Memoria Corsair Vengeance RGB RS, 8GB (1x8GB), DDR4, 3200MHz, C16, Preta",
@@ -87,7 +87,7 @@
      "link": "https://pruuu.me/4jzuKqM",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -60.6
+     "pct_normal": -42.2
     },
     {
      "titulo": "Memória RAM Adata XPG, 8GB, 2666MHz, DDR4, CL19, Verde - AD4U26668G19-SGN",
@@ -98,7 +98,7 @@
      "link": "https://www.kabum.com.br/produto/474937",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -63.1
+     "pct_normal": -44.4
     },
     {
      "titulo": "Memória RAM Kingston Fury Beast, 8GB, 3200MHz, DDR4, CL16, Preto - KF432C16BB/8",
@@ -109,7 +109,7 @@
      "link": "https://www.kabum.com.br/produto/172365",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -68.1
+     "pct_normal": -48.9
     },
     {
      "titulo": "Memória RAM Corsair Vengeance LPX, 8GB, 2666MHz, DDR4, CL16, Preto - CMK8GX4M1A2666C16",
@@ -120,7 +120,7 @@
      "link": "https://www.kabum.com.br/produto/89940",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -69.6
+     "pct_normal": -50.2
     },
     {
      "titulo": "Memória RAM Corsair Vengeance LPX, 8GB, 2400MHz, DDR4, CL16, Preto - CMK8GX4M1A2400C16",
@@ -131,7 +131,7 @@
      "link": "https://www.kabum.com.br/produto/84471",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -70.6
+     "pct_normal": -51.1
     },
     {
      "titulo": "Memória RAM PCYes RGB, 8GB, 3200MHz, DDR4, CL16, UDIMM, Branco - PM083200D4WR",
@@ -142,7 +142,7 @@
      "link": "https://www.kabum.com.br/produto/1078531",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -70.6
+     "pct_normal": -51.1
     },
     {
      "titulo": "Memória RAM Corsair Vengeance RGB RS, 8GB, 3200MHz, DDR4, CL16, Preto - CMG8GX4M1E3200C16",
@@ -153,7 +153,7 @@
      "link": "https://www.kabum.com.br/produto/382750",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -75.7
+     "pct_normal": -55.6
     },
     {
      "titulo": "Memória RAM Corsair Vengeance LPX, 8GB, 3200MHz, DDR4, CL16, Preto - CMK8GX4M1Z3200C16",
@@ -164,7 +164,7 @@
      "link": "https://www.kabum.com.br/produto/429166",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -88.2
+     "pct_normal": -66.7
     },
     {
      "titulo": "Memória RAM Corsair Vengeance LPX, 8GB, 3200MHz, DDR4, CL16, Preta - CMK8GX4M1E3200C16",
@@ -175,7 +175,7 @@
      "link": "https://www.kabum.com.br/produto/229176",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -100.8
+     "pct_normal": -77.8
     },
     {
      "titulo": "Memória RAM Corsair Vengeance RGB Pro, 8GB, 3200MHz, DDR4, CL16, Preta - CMW8GX4M1E3200C16",
@@ -186,7 +186,7 @@
      "link": "https://www.kabum.com.br/produto/229177",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -100.8
+     "pct_normal": -77.8
     },
     {
      "titulo": "Memória RAM Kingston Fury Beast, RGB, 8GB, 3600MHz, DDR4, CL17, Preto - KF436C17BB2A/8",
@@ -197,7 +197,7 @@
      "link": "https://www.kabum.com.br/produto/480538",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -120.8
+     "pct_normal": -95.5
     },
     {
      "titulo": "Memória Ram Kingston Fury Beast RGB, 8GB, DDR4, 3200MHz, Para Desktop/gamers, Kf432c16bb2a/8",
@@ -208,7 +208,7 @@
      "link": "https://www.kabum.com.br/produto/538588",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -132.1
+     "pct_normal": -105.6
     }
    ]
   },
@@ -217,9 +217,9 @@
    "componente": "Memória RAM",
    "teto": 850.0,
    "desconto_min": 10.0,
-   "normal": 964.99,
+   "normal": 939.99,
    "menor": 899.99,
-   "total_encontrado": 198,
+   "total_encontrado": 186,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -231,7 +231,7 @@
      "link": "https://pruuu.me/4BqiQp9",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": 6.7
+     "pct_normal": 4.3
     },
     {
      "titulo": "Memória RAM Patriot Viper Elite II, 16GB, 3200MHz, DDR4, CL18, Vermelho e Preto - PVE2416G320C8",
@@ -242,7 +242,7 @@
      "link": "https://www.kabum.com.br/produto/1078362",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -2.6
+     "pct_normal": -5.3
     },
     {
      "titulo": "Memória RAM Corsair Vengeance LPX 16GB 3000Mhz DDR4 C16 Black - CMK16GX4M1D3000C16",
@@ -253,7 +253,7 @@
      "link": "https://www.kabum.com.br/produto/110765",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -3.6
+     "pct_normal": -6.4
     },
     {
      "titulo": "Memória RAM PCYes, 16GB, 2666MHz, DDR4, CL19, UDIMM, Preto - PM162666D4",
@@ -264,7 +264,7 @@
      "link": "https://www.kabum.com.br/produto/1078537",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -3.6
+     "pct_normal": -6.4
     },
     {
      "titulo": "Memória RAM Husky Impulse, RGB, 16GB, 3200MHz, DDR4, CL22, Preto - HRM002163222RGB",
@@ -275,7 +275,7 @@
      "link": "https://www.kabum.com.br/produto/996479",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -7.7
+     "pct_normal": -10.5
     },
     {
      "titulo": "Memória RAM Husky Impulse, 16GB, 3200MHz, DDR4, CL22, Preto - HRM001163222PT",
@@ -286,7 +286,7 @@
      "link": "https://www.kabum.com.br/produto/922166",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -8.8
+     "pct_normal": -11.7
     },
     {
      "titulo": "Memória RAM Corsair Vengeance LPX, 16GB, 2400MHz, DDR4, CL16, Preto - CMK16GX4M1A2400C16",
@@ -297,7 +297,18 @@
      "link": "https://www.kabum.com.br/produto/89621",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -9.8
+     "pct_normal": -12.8
+    },
+    {
+     "titulo": "Memória RAM Corsair Vengeance LPX, 16GB, 2666MHz, DDR4, CL16, Preto - CMK16GX4M1A2666C16",
+     "preco": 1079.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/101657",
+     "extra": "Oferta relâmpago",
+     "abaixo_teto": false,
+     "pct_normal": -14.9
     },
     {
      "titulo": "Memória RAM Adata XPG, 16GB, 2666MHz, DDR4, CL19, Verde - AD4U266616G19-SGN",
@@ -308,18 +319,7 @@
      "link": "https://www.kabum.com.br/produto/474940",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -15.3
-    },
-    {
-     "titulo": "Memória RAM Corsair Vengeance LPX, 16GB, 2666MHz, DDR4, CL16, Preto - CMK16GX4M1A2666C16",
-     "preco": 1129.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/101657",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -17.1
+     "pct_normal": -18.4
     },
     {
      "titulo": "Memória RAM PCYes RGB, 16GB, 3200MHz, DDR4, CL16, UDIMM, Preto - PM163200D4BR",
@@ -330,7 +330,7 @@
      "link": "https://www.kabum.com.br/produto/1078532",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -17.1
+     "pct_normal": -20.2
     },
     {
      "titulo": "Memória RAM Corsair Vengeance LPX 16GB, 2400MHz, DDR4, CL14, Preto - CMK16GX4M1A2400C14",
@@ -341,7 +341,7 @@
      "link": "https://www.kabum.com.br/produto/89620",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -17.1
+     "pct_normal": -20.2
     },
     {
      "titulo": "Memória RAM PCYes RGB, 16GB, 3200MHz, DDR4, CL16, UDIMM, Branco - PM163200D4WR",
@@ -352,7 +352,7 @@
      "link": "https://www.kabum.com.br/produto/1078536",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -24.4
+     "pct_normal": -27.7
     },
     {
      "titulo": "Memória RAM Corsair Vengeance RGB Pro, 16GB (2x8GB), 2666MHz, DDR4, CL16, Preto - CMW16GX4M2A2666C16",
@@ -363,7 +363,7 @@
      "link": "https://www.kabum.com.br/produto/97099",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -37.5
+     "pct_normal": -41.2
     },
     {
      "titulo": "Memória RAM XPG Spectrix D35G, RGB, 16GB, 3200MHz, DDR4, CL16, Preto - AX4U320016G16A-SBKD35G",
@@ -374,7 +374,7 @@
      "link": "https://www.kabum.com.br/produto/474946",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -42.0
+     "pct_normal": -45.7
     },
     {
      "titulo": "Memória RAM Corsair Vengeance RGB PRO SL, 16GB (2x8GB), 3200MHz, DDR4, CL16, Preto - CMH16GX4M2E3200C16",
@@ -385,7 +385,7 @@
      "link": "https://www.kabum.com.br/produto/382752",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -55.4
+     "pct_normal": -59.6
     }
    ]
   },
@@ -394,9 +394,9 @@
    "componente": "SSD",
    "teto": 600.0,
    "desconto_min": 10.0,
-   "normal": 627.99,
+   "normal": 663.99,
    "menor": 859.99,
-   "total_encontrado": 198,
+   "total_encontrado": 186,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -408,7 +408,7 @@
      "link": "https://www.kabum.com.br/produto/1038206",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -36.9
+     "pct_normal": -29.5
     },
     {
      "titulo": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 3000 MB/s, Azul - SNV3S/500G",
@@ -419,7 +419,7 @@
      "link": "https://www.kabum.com.br/produto/621161",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -43.3
+     "pct_normal": -35.5
     },
     {
      "titulo": "SSD SanDisk SN3000, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 4100 MB/s - WDS500G4G0E",
@@ -430,7 +430,7 @@
      "link": "https://www.kabum.com.br/produto/679873",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -43.3
+     "pct_normal": -35.5
     },
     {
      "titulo": "SSD SATA III SanDisk 500GB 520, Preto - SDSS51500GAB-000G0",
@@ -441,7 +441,7 @@
      "link": "https://www.kabum.com.br/produto/1038209",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -48.1
+     "pct_normal": -40.1
     },
     {
      "titulo": "SSD SanDisk Optimus GX 7100, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 6800 MB/s, Gravação: 5800 MB/s - SDSP71500GAN-000E0",
@@ -452,7 +452,7 @@
      "link": "https://www.kabum.com.br/produto/1003574",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -51.3
+     "pct_normal": -43.1
     },
     {
      "titulo": "SSD SanDisk WD Blue, 500GB, 2.5\", SATA III, Leitura: 560 MB/s, Gravação: 510 MB/s, Preto - WDS500G3B0A",
@@ -463,7 +463,7 @@
      "link": "https://www.kabum.com.br/produto/351526",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -51.3
+     "pct_normal": -43.1
     },
     {
      "titulo": "SSD Kingston NV3, 500GB, M.2 2230, PCIe 4.0 x4, NVMe, Leitura: 6000 MB/s, Gravação: 5000 MB/s - SNV3SM3/500G",
@@ -474,7 +474,7 @@
      "link": "https://www.kabum.com.br/produto/885084",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -83.1
+     "pct_normal": -73.2
     }
    ]
   }
@@ -492,7 +492,8 @@
    "2026-12-10": 4399.99,
    "2026-12-11": 4399.99,
    "2026-12-12": 4699.99,
-   "2026-12-13": 4799.99
+   "2026-12-13": 4799.99,
+   "2026-12-14": 4799.99
   },
   "RAM 8GB DDR4": {
    "2026-12-03": 449.99,
@@ -505,7 +506,8 @@
    "2026-12-10": 347.0,
    "2026-12-11": 347.0,
    "2026-12-12": 449.99,
-   "2026-12-13": 449.99
+   "2026-12-13": 449.99,
+   "2026-12-14": 449.99
   },
   "RAM 16GB DDR4": {
    "2026-12-03": 939.99,
@@ -518,7 +520,8 @@
    "2026-12-10": 989.99,
    "2026-12-11": 989.99,
    "2026-12-12": 875.99,
-   "2026-12-13": 875.99
+   "2026-12-13": 875.99,
+   "2026-12-14": 899.99
   },
   "SSD 500GB": {
    "2026-12-03": 663.99,
@@ -531,7 +534,8 @@
    "2026-12-10": 679.99,
    "2026-12-11": 799.99,
    "2026-12-12": 799.99,
-   "2026-12-13": 859.99
+   "2026-12-13": 859.99,
+   "2026-12-14": 859.99
   }
  }
 }
