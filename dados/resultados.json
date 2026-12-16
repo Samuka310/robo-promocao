@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T02:14-03:00",
+ "atualizado_em": "2026-12-16T13:08-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -7,10 +7,21 @@
    "teto": 4000.0,
    "desconto_min": 10.0,
    "normal": 4699.99,
-   "menor": 5099.99,
-   "total_encontrado": 123,
+   "menor": 4459.99,
+   "total_encontrado": 125,
    "fontes_ok": true,
    "ofertas": [
+    {
+     "titulo": "Placa de Video Asus Radeon RX 9060 XT Dual, 16GB, GDDR6, 128-bit",
+     "preco": 4459.99,
+     "loja": "Pichau",
+     "fonte": "Telegram @pichauofertas",
+     "cupom": "",
+     "link": "https://pruuu.me/4BvV7DT",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": 5.1
+    },
     {
      "titulo": "Placa de Vídeo ASRock RX 9060 XT CL 16GO AMD Radeon, 16GB, GDDR6, 128bits, OpenGL 4.6, RDNA 4 - RX9060XT CL 16GO",
      "preco": 5099.99,
@@ -42,7 +53,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 489.99,
-   "total_encontrado": 190,
+   "total_encontrado": 192,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -58,25 +69,14 @@
     },
     {
      "titulo": "Memória RAM PCYes, 8GB, 3200MHz, DDR4, CL22, UDIMM, Preto - PM083200D4",
-     "preco": 549.99,
+     "preco": 599.99,
      "loja": "Kabum (vendido por KaBuM!)",
      "fonte": "Kabum",
      "cupom": "",
      "link": "https://www.kabum.com.br/produto/1078534",
-     "extra": "Oferta relâmpago",
-     "abaixo_teto": false,
-     "pct_normal": -22.2
-    },
-    {
-     "titulo": "Memoria Corsair Vengeance RGB RS, 8GB (1x8GB), DDR4, 3200MHz, C16, Preta",
-     "preco": 639.99,
-     "loja": "Pichau",
-     "fonte": "Telegram @pichauofertas",
-     "cupom": "",
-     "link": "https://pruuu.me/3XLIru7",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -42.2
+     "pct_normal": -33.3
     },
     {
      "titulo": "Memória RAM Adata XPG, 8GB, 2666MHz, DDR4, CL19, Verde - AD4U26668G19-SGN",
@@ -196,21 +196,10 @@
    "teto": 850.0,
    "desconto_min": 10.0,
    "normal": 939.99,
-   "menor": 799.99,
-   "total_encontrado": 190,
+   "menor": 999.99,
+   "total_encontrado": 192,
    "fontes_ok": true,
    "ofertas": [
-    {
-     "titulo": "Memoria Indilinx Magic I, 16GB (1x16GB), DDR4, 3200MHz, C19, Preto",
-     "preco": 799.99,
-     "loja": "Pichau",
-     "fonte": "Telegram @pichauofertas",
-     "cupom": "",
-     "link": "https://pruuu.me/4AWPHlq",
-     "extra": "",
-     "abaixo_teto": true,
-     "pct_normal": 14.9
-    },
     {
      "titulo": "Memória RAM Corsair Vengeance LPX 16GB 3000Mhz DDR4 C16 Black - CMK16GX4M1D3000C16",
      "preco": 999.99,
@@ -364,6 +353,17 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -73.4
+    },
+    {
+     "titulo": "Memória RAM Kingston Fury Renegade RGB, 16GB, DDR4, 3200MHz, CL16, Preto - KF432C16RB12A/16",
+     "preco": 1649.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/496109",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -75.5
     }
    ]
   },
@@ -374,7 +374,7 @@
    "desconto_min": 10.0,
    "normal": 679.99,
    "menor": 799.99,
-   "total_encontrado": 190,
+   "total_encontrado": 192,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -451,7 +451,7 @@
    "2026-12-13": 4799.99,
    "2026-12-14": 4799.99,
    "2026-12-15": 4799.99,
-   "2026-12-16": 5099.99
+   "2026-12-16": 4459.99
   },
   "RAM 8GB DDR4": {
    "2026-12-03": 449.99,
