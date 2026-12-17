@@ -1,14 +1,14 @@
 {
- "atualizado_em": "2026-12-16T20:04-03:00",
+ "atualizado_em": "2026-12-17T00:14-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
    "componente": "Placa de vídeo",
    "teto": 4000.0,
    "desconto_min": 10.0,
-   "normal": 4699.99,
+   "normal": 4649.99,
    "menor": 4459.99,
-   "total_encontrado": 118,
+   "total_encontrado": 128,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -20,7 +20,7 @@
      "link": "https://pruuu.me/4BvV7DT",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": 5.1
+     "pct_normal": 4.1
     },
     {
      "titulo": "Placa de Vídeo ASRock RX 9060 XT CL 16GO AMD Radeon, 16GB, GDDR6, 128bits, OpenGL 4.6, RDNA 4 - RX9060XT CL 16GO",
@@ -31,7 +31,7 @@
      "link": "https://www.kabum.com.br/produto/779095",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -8.5
+     "pct_normal": -9.7
     }
    ]
   },
@@ -42,7 +42,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 489.99,
-   "total_encontrado": 187,
+   "total_encontrado": 197,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -186,7 +186,7 @@
    "desconto_min": 10.0,
    "normal": 939.99,
    "menor": 999.99,
-   "total_encontrado": 187,
+   "total_encontrado": 197,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -361,9 +361,9 @@
    "componente": "SSD",
    "teto": 600.0,
    "desconto_min": 10.0,
-   "normal": 679.99,
+   "normal": 739.99,
    "menor": 799.99,
-   "total_encontrado": 187,
+   "total_encontrado": 197,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -375,7 +375,7 @@
      "link": "https://www.kabum.com.br/produto/621161",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -17.6
+     "pct_normal": -8.1
     },
     {
      "titulo": "SSD SanDisk 320, 500GB, 2.5\", SATA III, Leitura: 545 MB/s, Preto - SDSS31500GBB-000G0",
@@ -386,7 +386,7 @@
      "link": "https://www.kabum.com.br/produto/1038206",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -26.5
+     "pct_normal": -16.2
     },
     {
      "titulo": "SSD SanDisk SN3000, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 4100 MB/s - WDS500G4G0E",
@@ -397,7 +397,7 @@
      "link": "https://www.kabum.com.br/produto/679873",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -32.4
+     "pct_normal": -21.6
     },
     {
      "titulo": "SSD SATA III SanDisk 500GB 520, Preto - SDSS51500GAB-000G0",
@@ -408,7 +408,7 @@
      "link": "https://www.kabum.com.br/produto/1038209",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -36.8
+     "pct_normal": -25.7
     },
     {
      "titulo": "SSD SanDisk Optimus GX 7100, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 6800 MB/s, Gravação: 5800 MB/s - SDSP71500GAN-000E0",
@@ -419,7 +419,7 @@
      "link": "https://www.kabum.com.br/produto/1003574",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -39.7
+     "pct_normal": -28.4
     }
    ]
   }
@@ -440,7 +440,8 @@
    "2026-12-13": 4799.99,
    "2026-12-14": 4799.99,
    "2026-12-15": 4799.99,
-   "2026-12-16": 4459.99
+   "2026-12-16": 4459.99,
+   "2026-12-17": 4459.99
   },
   "RAM 8GB DDR4": {
    "2026-12-03": 449.99,
@@ -456,7 +457,8 @@
    "2026-12-13": 449.99,
    "2026-12-14": 449.99,
    "2026-12-15": 459.99,
-   "2026-12-16": 489.99
+   "2026-12-16": 489.99,
+   "2026-12-17": 489.99
   },
   "RAM 16GB DDR4": {
    "2026-12-03": 939.99,
@@ -472,7 +474,8 @@
    "2026-12-13": 875.99,
    "2026-12-14": 899.99,
    "2026-12-15": 989.99,
-   "2026-12-16": 799.99
+   "2026-12-16": 799.99,
+   "2026-12-17": 999.99
   },
   "SSD 500GB": {
    "2026-12-03": 663.99,
@@ -488,7 +491,8 @@
    "2026-12-13": 859.99,
    "2026-12-14": 859.99,
    "2026-12-15": 799.99,
-   "2026-12-16": 799.99
+   "2026-12-16": 799.99,
+   "2026-12-17": 799.99
   }
  }
 }
