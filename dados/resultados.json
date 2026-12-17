@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T07:09-03:00",
+ "atualizado_em": "2026-12-17T13:38-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -7,33 +7,10 @@
    "teto": 4000.0,
    "desconto_min": 10.0,
    "normal": 4649.99,
-   "menor": 4459.99,
-   "total_encontrado": 129,
+   "menor": null,
+   "total_encontrado": 122,
    "fontes_ok": true,
-   "ofertas": [
-    {
-     "titulo": "Placa de Video Asus Radeon RX 9060 XT Dual, 16GB, GDDR6, 128-bit",
-     "preco": 4459.99,
-     "loja": "Pichau",
-     "fonte": "Telegram @pichauofertas",
-     "cupom": "",
-     "link": "https://pruuu.me/4BvV7DT",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": 4.1
-    },
-    {
-     "titulo": "Placa de Vídeo ASRock RX 9060 XT CL 16GO AMD Radeon, 16GB, GDDR6, 128bits, OpenGL 4.6, RDNA 4 - RX9060XT CL 16GO",
-     "preco": 5099.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/779095",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -9.7
-    }
-   ]
+   "ofertas": []
   },
   {
    "peca": "RAM 8GB DDR4",
@@ -42,7 +19,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 489.99,
-   "total_encontrado": 197,
+   "total_encontrado": 192,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -186,7 +163,7 @@
    "desconto_min": 10.0,
    "normal": 939.99,
    "menor": 999.99,
-   "total_encontrado": 197,
+   "total_encontrado": 192,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -241,17 +218,6 @@
      "cupom": "",
      "link": "https://www.kabum.com.br/produto/996479",
      "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -17.0
-    },
-    {
-     "titulo": "Memória RAM Corsair Vengeance LPX, 16GB, 2666MHz, DDR4, CL16, Preto - CMK16GX4M1A2666C16",
-     "preco": 1099.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/101657",
-     "extra": "Oferta relâmpago",
      "abaixo_teto": false,
      "pct_normal": -17.0
     },
@@ -353,6 +319,17 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -96.8
+    },
+    {
+     "titulo": "Memória RAM Kingston Fury Beast, 16GB, 3600MHz, DDR4, CL18, Preto - KF436C18BB/16",
+     "preco": 1999.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/172372",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -112.8
     }
    ]
   },
@@ -363,7 +340,7 @@
    "desconto_min": 10.0,
    "normal": 739.99,
    "menor": 799.99,
-   "total_encontrado": 197,
+   "total_encontrado": 192,
    "fontes_ok": true,
    "ofertas": [
     {
