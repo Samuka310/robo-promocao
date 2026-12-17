@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T13:38-03:00",
+ "atualizado_em": "2026-12-17T17:49-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4649.99,
    "menor": null,
-   "total_encontrado": 122,
+   "total_encontrado": 127,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -18,10 +18,21 @@
    "teto": 420.0,
    "desconto_min": 10.0,
    "normal": 449.99,
-   "menor": 489.99,
-   "total_encontrado": 192,
+   "menor": 449.99,
+   "total_encontrado": 194,
    "fontes_ok": true,
    "ofertas": [
+    {
+     "titulo": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
+     "preco": 449.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/922165",
+     "extra": "Oferta relâmpago",
+     "abaixo_teto": false,
+     "pct_normal": 0.0
+    },
     {
      "titulo": "Memória RAM Lexar 8GB, 3200MHz, DDR4, CL22, Preto - LD4AU008G-B3200GSST",
      "preco": 489.99,
@@ -76,17 +87,6 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -51.1
-    },
-    {
-     "titulo": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
-     "preco": 699.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/922165",
-     "extra": "Oferta relâmpago",
-     "abaixo_teto": false,
-     "pct_normal": -55.6
     },
     {
      "titulo": "Memória RAM Corsair Vengeance RGB RS, 8GB, 3200MHz, DDR4, CL16, Preto - CMG8GX4M1E3200C16",
@@ -162,10 +162,21 @@
    "teto": 850.0,
    "desconto_min": 10.0,
    "normal": 939.99,
-   "menor": 999.99,
-   "total_encontrado": 192,
+   "menor": 699.99,
+   "total_encontrado": 194,
    "fontes_ok": true,
    "ofertas": [
+    {
+     "titulo": "Memória RAM Husky Impulse, 16GB, 3200MHz, DDR4, CL22, Preto - HRM001163222PT",
+     "preco": 699.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/922166",
+     "extra": "Oferta relâmpago",
+     "abaixo_teto": true,
+     "pct_normal": 25.5
+    },
     {
      "titulo": "Memória RAM Corsair Vengeance LPX 16GB 3000Mhz DDR4 C16 Black - CMK16GX4M1D3000C16",
      "preco": 999.99,
@@ -242,17 +253,6 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -20.2
-    },
-    {
-     "titulo": "Memória RAM Husky Impulse, 16GB, 3200MHz, DDR4, CL22, Preto - HRM001163222PT",
-     "preco": 1159.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/922166",
-     "extra": "Oferta relâmpago",
-     "abaixo_teto": false,
-     "pct_normal": -23.4
     },
     {
      "titulo": "Memória RAM PCYes RGB, 16GB, 3200MHz, DDR4, CL16, UDIMM, Branco - PM163200D4WR",
@@ -340,7 +340,7 @@
    "desconto_min": 10.0,
    "normal": 739.99,
    "menor": 799.99,
-   "total_encontrado": 192,
+   "total_encontrado": 194,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -435,7 +435,7 @@
    "2026-12-14": 449.99,
    "2026-12-15": 459.99,
    "2026-12-16": 489.99,
-   "2026-12-17": 489.99
+   "2026-12-17": 449.99
   },
   "RAM 16GB DDR4": {
    "2026-12-03": 939.99,
@@ -452,7 +452,7 @@
    "2026-12-14": 899.99,
    "2026-12-15": 989.99,
    "2026-12-16": 799.99,
-   "2026-12-17": 999.99
+   "2026-12-17": 699.99
   },
   "SSD 500GB": {
    "2026-12-03": 663.99,
