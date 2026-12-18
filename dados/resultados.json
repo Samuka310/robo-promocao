@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T08:29-03:00",
+ "atualizado_em": "2026-12-18T13:54-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -7,10 +7,22 @@
    "teto": 4000.0,
    "desconto_min": 10.0,
    "normal": 4599.99,
-   "menor": null,
-   "total_encontrado": 129,
+   "menor": 4489.99,
+   "total_encontrado": 123,
    "fontes_ok": true,
-   "ofertas": []
+   "ofertas": [
+    {
+     "titulo": "Placa de Video XFX Radeon RX 9060 XT Swift Gaming Edition OC, 16GB, GDDR6, 128-bit",
+     "preco": 4489.99,
+     "loja": "Pichau",
+     "fonte": "Telegram @pichauofertas",
+     "cupom": "",
+     "link": "https://pruuu.me/4lcGhgS",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": 2.4
+    }
+   ]
   },
   {
    "peca": "RAM 8GB DDR4",
@@ -19,7 +31,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 449.99,
-   "total_encontrado": 196,
+   "total_encontrado": 190,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -162,10 +174,21 @@
    "teto": 850.0,
    "desconto_min": 10.0,
    "normal": 939.99,
-   "menor": 699.99,
-   "total_encontrado": 196,
+   "menor": 350.0,
+   "total_encontrado": 190,
    "fontes_ok": true,
    "ofertas": [
+    {
+     "titulo": "➡️ Memória DDR4 16GB (2x 8GB) / 3.200MHz Corsair Vengeance LPX CMK16GX4M2B3200C16 Preto",
+     "preco": 350.0,
+     "loja": "Amazon",
+     "fonte": "Telegram @promobit",
+     "cupom": "https",
+     "link": "https://link.amazon/B03mVhctf",
+     "extra": "",
+     "abaixo_teto": true,
+     "pct_normal": 62.8
+    },
     {
      "titulo": "Memória RAM Husky Impulse, 16GB, 3200MHz, DDR4, CL22, Preto - HRM001163222PT",
      "preco": 699.99,
@@ -176,6 +199,17 @@
      "extra": "Oferta relâmpago",
      "abaixo_teto": true,
      "pct_normal": 25.5
+    },
+    {
+     "titulo": "Memoria Mancer Dantalion L, 16GB (1x16GB), DDR4, 2666MHz, C19",
+     "preco": 859.99,
+     "loja": "Pichau",
+     "fonte": "Telegram @pichauofertas",
+     "cupom": "",
+     "link": "https://pruuu.me/4BzxNFl",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": 8.5
     },
     {
      "titulo": "Memória RAM Corsair Vengeance LPX 16GB 3000Mhz DDR4 C16 Black - CMK16GX4M1D3000C16",
@@ -277,6 +311,17 @@
      "pct_normal": -41.2
     },
     {
+     "titulo": "Memória RAM Kingston Fury Beast, 16GB, 3200MHz, DDR4, CL16, Preto - KF432C16BB1/16",
+     "preco": 1499.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/172366",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -59.6
+    },
+    {
      "titulo": "Memória RAM Corsair Vengeance RGB PRO SL, 16GB (2x8GB), 3200MHz, DDR4, CL16, Preto - CMH16GX4M2E3200C16",
      "preco": 1599.99,
      "loja": "Kabum (vendido por KaBuM!)",
@@ -297,39 +342,6 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -73.4
-    },
-    {
-     "titulo": "Memória RAM Kingston Fury Renegade RGB, 16GB, DDR4, 3200MHz, CL16, Preto - KF432C16RB12A/16",
-     "preco": 1649.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/496109",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -75.5
-    },
-    {
-     "titulo": "Memória RAM Kingston Fury Beast, RGB, 16GB (2x8GB), 3600MHz, DDR4, CL17, Preto - KF436C17BB2AK2/16",
-     "preco": 1849.9,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/480539",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -96.8
-    },
-    {
-     "titulo": "Memória RAM Kingston Fury Beast, 16GB, 3600MHz, DDR4, CL18, Preto - KF436C18BB/16",
-     "preco": 1999.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/172372",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -112.8
     }
    ]
   },
@@ -340,7 +352,7 @@
    "desconto_min": 10.0,
    "normal": 799.99,
    "menor": 799.99,
-   "total_encontrado": 196,
+   "total_encontrado": 190,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -418,7 +430,8 @@
    "2026-12-14": 4799.99,
    "2026-12-15": 4799.99,
    "2026-12-16": 4459.99,
-   "2026-12-17": 4459.99
+   "2026-12-17": 4459.99,
+   "2026-12-18": 4489.99
   },
   "RAM 8GB DDR4": {
    "2026-12-03": 449.99,
@@ -454,7 +467,7 @@
    "2026-12-15": 989.99,
    "2026-12-16": 799.99,
    "2026-12-17": 699.99,
-   "2026-12-18": 699.99
+   "2026-12-18": 350.0
   },
   "SSD 500GB": {
    "2026-12-03": 663.99,
