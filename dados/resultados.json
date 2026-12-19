@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T08:03-03:00",
+ "atualizado_em": "2026-12-19T12:54-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -7,22 +7,10 @@
    "teto": 4000.0,
    "desconto_min": 10.0,
    "normal": 4529.99,
-   "menor": 4489.99,
-   "total_encontrado": 129,
+   "menor": null,
+   "total_encontrado": 123,
    "fontes_ok": true,
-   "ofertas": [
-    {
-     "titulo": "Placa de Video XFX Radeon RX 9060 XT Swift Gaming Edition OC, 16GB, GDDR6, 128-bit",
-     "preco": 4489.99,
-     "loja": "Pichau",
-     "fonte": "Telegram @pichauofertas",
-     "cupom": "",
-     "link": "https://pruuu.me/4lcGhgS",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": 0.9
-    }
-   ]
+   "ofertas": []
   },
   {
    "peca": "RAM 8GB DDR4",
@@ -31,7 +19,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 449.99,
-   "total_encontrado": 196,
+   "total_encontrado": 190,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -44,6 +32,17 @@
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
      "pct_normal": 0.0
+    },
+    {
+     "titulo": "Memoria Team Group T-Force Vulcan Z, 8GB (1x8GB), DDR4, 3200MHz, C16, Cinza",
+     "preco": 479.99,
+     "loja": "Pichau",
+     "fonte": "Telegram @pichauofertas",
+     "cupom": "",
+     "link": "https://pruuu.me/4ANnj5n",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -6.7
     },
     {
      "titulo": "Memória RAM Lexar 8GB, 3200MHz, DDR4, CL22, Preto - LD4AU008G-B3200GSST",
@@ -175,7 +174,7 @@
    "desconto_min": 10.0,
    "normal": 919.99,
    "menor": 699.99,
-   "total_encontrado": 196,
+   "total_encontrado": 190,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -352,7 +351,7 @@
    "desconto_min": 10.0,
    "normal": 799.99,
    "menor": 799.99,
-   "total_encontrado": 196,
+   "total_encontrado": 190,
    "fontes_ok": true,
    "ofertas": [
     {
