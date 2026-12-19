@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T18:02-03:00",
+ "atualizado_em": "2026-12-18T21:28-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -7,32 +7,10 @@
    "teto": 4000.0,
    "desconto_min": 10.0,
    "normal": 4599.99,
-   "menor": 3313.0,
-   "total_encontrado": 127,
+   "menor": 4489.99,
+   "total_encontrado": 124,
    "fontes_ok": true,
    "ofertas": [
-    {
-     "titulo": "➡️ GPU POWERCOLOR AMD RADEON RX 9060XT 16GB GDDR6 128BITS 16G-A",
-     "preco": 3313.0,
-     "loja": "Amazon",
-     "fonte": "Telegram @nerdofertas",
-     "cupom": "https",
-     "link": "https://link.amazon/B0ghjrhSj",
-     "extra": "",
-     "abaixo_teto": true,
-     "pct_normal": 28.0
-    },
-    {
-     "titulo": "GPU POWERCOLOR AMD RADEON RX 9060XT 16GB GDDR6 128BITS 16G-A",
-     "preco": 3313.0,
-     "loja": "Amazon",
-     "fonte": "Telegram @ofertasgamer",
-     "cupom": "",
-     "link": "https://link.amazon/B059tIsWx",
-     "extra": "",
-     "abaixo_teto": true,
-     "pct_normal": 28.0
-    },
     {
      "titulo": "Placa de Video XFX Radeon RX 9060 XT Swift Gaming Edition OC, 16GB, GDDR6, 128-bit",
      "preco": 4489.99,
@@ -53,7 +31,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 449.99,
-   "total_encontrado": 194,
+   "total_encontrado": 191,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -197,7 +175,7 @@
    "desconto_min": 10.0,
    "normal": 939.99,
    "menor": 699.99,
-   "total_encontrado": 194,
+   "total_encontrado": 191,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -374,7 +352,7 @@
    "desconto_min": 10.0,
    "normal": 799.99,
    "menor": 799.99,
-   "total_encontrado": 194,
+   "total_encontrado": 191,
    "fontes_ok": true,
    "ofertas": [
     {
