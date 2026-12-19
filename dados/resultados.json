@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T16:42-03:00",
+ "atualizado_em": "2026-12-19T19:36-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4529.99,
    "menor": null,
-   "total_encontrado": 127,
+   "total_encontrado": 90,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -18,21 +18,10 @@
    "teto": 420.0,
    "desconto_min": 10.0,
    "normal": 449.99,
-   "menor": 449.99,
-   "total_encontrado": 194,
+   "menor": 479.99,
+   "total_encontrado": 90,
    "fontes_ok": true,
    "ofertas": [
-    {
-     "titulo": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
-     "preco": 449.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/922165",
-     "extra": "Oferta relâmpago",
-     "abaixo_teto": false,
-     "pct_normal": 0.0
-    },
     {
      "titulo": "Memoria Team Group T-Force Vulcan Z, 8GB (1x8GB), DDR4, 3200MHz, C16, Cinza",
      "preco": 479.99,
@@ -43,127 +32,6 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -6.7
-    },
-    {
-     "titulo": "Memória RAM Lexar 8GB, 3200MHz, DDR4, CL22, Preto - LD4AU008G-B3200GSST",
-     "preco": 489.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/548584",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -8.9
-    },
-    {
-     "titulo": "Memória RAM PCYes, 8GB, 3200MHz, DDR4, CL22, UDIMM, Preto - PM083200D4",
-     "preco": 599.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/1078534",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -33.3
-    },
-    {
-     "titulo": "Memória RAM Adata XPG, 8GB, 2666MHz, DDR4, CL19, Verde - AD4U26668G19-SGN",
-     "preco": 649.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/474937",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -44.4
-    },
-    {
-     "titulo": "Memória RAM Kingston Fury Beast, 8GB, 3200MHz, DDR4, CL16, Preto - KF432C16BB/8",
-     "preco": 669.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/172365",
-     "extra": "Oferta relâmpago",
-     "abaixo_teto": false,
-     "pct_normal": -48.9
-    },
-    {
-     "titulo": "Memória RAM PCYes RGB, 8GB, 3200MHz, DDR4, CL16, UDIMM, Branco - PM083200D4WR",
-     "preco": 679.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/1078531",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -51.1
-    },
-    {
-     "titulo": "Memória RAM Corsair Vengeance RGB RS, 8GB, 3200MHz, DDR4, CL16, Preto - CMG8GX4M1E3200C16",
-     "preco": 699.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/382750",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -55.6
-    },
-    {
-     "titulo": "Memória RAM Corsair Vengeance LPX, 8GB, 2400MHz, DDR4, CL16, Preto - CMK8GX4M1A2400C16",
-     "preco": 739.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/84471",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -64.4
-    },
-    {
-     "titulo": "Memória RAM Corsair Vengeance LPX, 8GB, 3200MHz, DDR4, CL16, Preto - CMK8GX4M1Z3200C16",
-     "preco": 749.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/429166",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -66.7
-    },
-    {
-     "titulo": "Memória RAM Corsair Vengeance LPX, 8GB, 3200MHz, DDR4, CL16, Preta - CMK8GX4M1E3200C16",
-     "preco": 799.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/229176",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -77.8
-    },
-    {
-     "titulo": "Memória RAM Kingston Fury Beast, RGB, 8GB, 3600MHz, DDR4, CL17, Preto - KF436C17BB2A/8",
-     "preco": 879.9,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/480538",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -95.5
-    },
-    {
-     "titulo": "Memória Ram Kingston Fury Beast RGB, 8GB, DDR4, 3200MHz, Para Desktop/gamers, Kf432c16bb2a/8",
-     "preco": 959.99,
-     "loja": "Kabum (vendido por TERABYTE)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/538588",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -113.3
     }
    ]
   },
@@ -173,176 +41,10 @@
    "teto": 850.0,
    "desconto_min": 10.0,
    "normal": 919.99,
-   "menor": 699.99,
-   "total_encontrado": 194,
+   "menor": null,
+   "total_encontrado": 90,
    "fontes_ok": true,
-   "ofertas": [
-    {
-     "titulo": "Memória RAM Husky Impulse, 16GB, 3200MHz, DDR4, CL22, Preto - HRM001163222PT",
-     "preco": 699.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/922166",
-     "extra": "Oferta relâmpago",
-     "abaixo_teto": true,
-     "pct_normal": 23.9
-    },
-    {
-     "titulo": "Memória RAM Corsair Vengeance LPX 16GB 3000Mhz DDR4 C16 Black - CMK16GX4M1D3000C16",
-     "preco": 999.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/110765",
-     "extra": "Oferta relâmpago",
-     "abaixo_teto": false,
-     "pct_normal": -8.7
-    },
-    {
-     "titulo": "Memória RAM PCYes, 16GB, 2666MHz, DDR4, CL19, UDIMM, Preto - PM162666D4",
-     "preco": 999.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/1078537",
-     "extra": "Oferta relâmpago",
-     "abaixo_teto": false,
-     "pct_normal": -8.7
-    },
-    {
-     "titulo": "Memória RAM Patriot Viper Elite II, 16GB, 3200MHz, DDR4, CL18, Vermelho e Preto - PVE2416G320C8",
-     "preco": 1039.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/1078362",
-     "extra": "Oferta relâmpago",
-     "abaixo_teto": false,
-     "pct_normal": -13.0
-    },
-    {
-     "titulo": "Memória RAM Corsair Vengeance LPX, 16GB, 2400MHz, DDR4, CL16, Preto - CMK16GX4M1A2400C16",
-     "preco": 1059.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/89621",
-     "extra": "Oferta relâmpago",
-     "abaixo_teto": false,
-     "pct_normal": -15.2
-    },
-    {
-     "titulo": "Memória RAM Husky Impulse, RGB, 16GB, 3200MHz, DDR4, CL22, Preto - HRM002163222RGB",
-     "preco": 1099.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/996479",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -19.6
-    },
-    {
-     "titulo": "Memória RAM PCYes RGB, 16GB, 3200MHz, DDR4, CL16, UDIMM, Preto - PM163200D4BR",
-     "preco": 1129.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/1078532",
-     "extra": "Oferta relâmpago",
-     "abaixo_teto": false,
-     "pct_normal": -22.8
-    },
-    {
-     "titulo": "Memória RAM Corsair Vengeance LPX 16GB, 2400MHz, DDR4, CL14, Preto - CMK16GX4M1A2400C14",
-     "preco": 1129.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/89620",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -22.8
-    },
-    {
-     "titulo": "Memória RAM PCYes RGB, 16GB, 3200MHz, DDR4, CL16, UDIMM, Branco - PM163200D4WR",
-     "preco": 1199.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/1078536",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -30.4
-    },
-    {
-     "titulo": "Memória RAM Corsair Vengeance RGB PRO SL, 16GB (2x8GB), 3200MHz, DDR4, CL16, Preto - CMH16GX4M2E3200C16",
-     "preco": 1599.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/382752",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -73.9
-    },
-    {
-     "titulo": "Memória RAM Kingston Fury Renegade, 16GB, 4000MHz, DDR4, CL19, Preto - KF440C19RB12/16",
-     "preco": 1629.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/519527",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -77.2
-    },
-    {
-     "titulo": "Memória RAM Kingston Fury Renegade RGB, 16GB, DDR4, 3200MHz, CL16, Preto - KF432C16RB12A/16",
-     "preco": 1649.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/496109",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -79.3
-    },
-    {
-     "titulo": "Memória RAM Kingston Fury Beast, RGB, 16GB (2x8GB), 3600MHz, DDR4, CL17, Preto - KF436C17BB2AK2/16",
-     "preco": 1849.9,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/480539",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -101.1
-    },
-    {
-     "titulo": "Memória RAM Kingston Fury Beast, 16GB, 3600MHz, DDR4, CL18, Preto - KF436C18BB/16",
-     "preco": 1999.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/172372",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -117.4
-    },
-    {
-     "titulo": "Memória RAM Kingston Fury Renegade, RGB, 16GB, DDR4, (2x8GB), 3600MHz, CL16, Preto - KF436C16RB2AK2/16",
-     "preco": 2029.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/496117",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -120.7
-    }
-   ]
+   "ofertas": []
   },
   {
    "peca": "SSD 500GB",
@@ -350,66 +52,10 @@
    "teto": 600.0,
    "desconto_min": 10.0,
    "normal": 799.99,
-   "menor": 799.99,
-   "total_encontrado": 194,
+   "menor": null,
+   "total_encontrado": 90,
    "fontes_ok": true,
-   "ofertas": [
-    {
-     "titulo": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 3000 MB/s, Azul - SNV3S/500G",
-     "preco": 799.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/621161",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": 0.0
-    },
-    {
-     "titulo": "SSD SanDisk 320, 500GB, 2.5\", SATA III, Leitura: 545 MB/s, Preto - SDSS31500GBB-000G0",
-     "preco": 859.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/1038206",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -7.5
-    },
-    {
-     "titulo": "SSD SanDisk SN3000, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 4100 MB/s - WDS500G4G0E",
-     "preco": 899.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/679873",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -12.5
-    },
-    {
-     "titulo": "SSD SATA III SanDisk 500GB 520, Preto - SDSS51500GAB-000G0",
-     "preco": 929.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/1038209",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -16.3
-    },
-    {
-     "titulo": "SSD SanDisk Optimus GX 7100, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 6800 MB/s, Gravação: 5800 MB/s - SDSP71500GAN-000E0",
-     "preco": 949.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/1003574",
-     "extra": "Oferta relâmpago",
-     "abaixo_teto": false,
-     "pct_normal": -18.8
-    }
-   ]
+   "ofertas": []
   }
  ],
  "alertas": [],
