@@ -1,14 +1,14 @@
 {
- "atualizado_em": "2026-12-19T22:27-03:00",
+ "atualizado_em": "2026-12-20T04:00-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
    "componente": "Placa de vídeo",
    "teto": 4000.0,
    "desconto_min": 10.0,
-   "normal": 4529.99,
+   "normal": 4489.99,
    "menor": null,
-   "total_encontrado": 128,
+   "total_encontrado": 132,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -19,7 +19,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 449.99,
-   "total_encontrado": 195,
+   "total_encontrado": 199,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -172,9 +172,9 @@
    "componente": "Memória RAM",
    "teto": 850.0,
    "desconto_min": 10.0,
-   "normal": 919.99,
+   "normal": 899.99,
    "menor": 999.99,
-   "total_encontrado": 195,
+   "total_encontrado": 199,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -186,7 +186,7 @@
      "link": "https://www.kabum.com.br/produto/110765",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -8.7
+     "pct_normal": -11.1
     },
     {
      "titulo": "Memória RAM PCYes, 16GB, 2666MHz, DDR4, CL19, UDIMM, Preto - PM162666D4",
@@ -197,7 +197,7 @@
      "link": "https://www.kabum.com.br/produto/1078537",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -8.7
+     "pct_normal": -11.1
     },
     {
      "titulo": "Memória RAM Patriot Viper Elite II, 16GB, 3200MHz, DDR4, CL18, Vermelho e Preto - PVE2416G320C8",
@@ -208,7 +208,7 @@
      "link": "https://www.kabum.com.br/produto/1078362",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -13.0
+     "pct_normal": -15.6
     },
     {
      "titulo": "Memória RAM Corsair Vengeance LPX, 16GB, 2400MHz, DDR4, CL16, Preto - CMK16GX4M1A2400C16",
@@ -219,7 +219,7 @@
      "link": "https://www.kabum.com.br/produto/89621",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -15.2
+     "pct_normal": -17.8
     },
     {
      "titulo": "Memória RAM Husky Impulse, RGB, 16GB, 3200MHz, DDR4, CL22, Preto - HRM002163222RGB",
@@ -230,7 +230,7 @@
      "link": "https://www.kabum.com.br/produto/996479",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -19.6
+     "pct_normal": -22.2
     },
     {
      "titulo": "Memória RAM PCYes RGB, 16GB, 3200MHz, DDR4, CL16, UDIMM, Preto - PM163200D4BR",
@@ -241,7 +241,7 @@
      "link": "https://www.kabum.com.br/produto/1078532",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -22.8
+     "pct_normal": -25.6
     },
     {
      "titulo": "Memória RAM Corsair Vengeance LPX 16GB, 2400MHz, DDR4, CL14, Preto - CMK16GX4M1A2400C14",
@@ -252,7 +252,7 @@
      "link": "https://www.kabum.com.br/produto/89620",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -22.8
+     "pct_normal": -25.6
     },
     {
      "titulo": "Memória RAM PCYes RGB, 16GB, 3200MHz, DDR4, CL16, UDIMM, Branco - PM163200D4WR",
@@ -263,7 +263,7 @@
      "link": "https://www.kabum.com.br/produto/1078536",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -30.4
+     "pct_normal": -33.3
     },
     {
      "titulo": "Memória RAM Corsair Vengeance RGB PRO SL, 16GB (2x8GB), 3200MHz, DDR4, CL16, Preto - CMH16GX4M2E3200C16",
@@ -274,7 +274,7 @@
      "link": "https://www.kabum.com.br/produto/382752",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -73.9
+     "pct_normal": -77.8
     },
     {
      "titulo": "Memória RAM Kingston Fury Renegade, 16GB, 4000MHz, DDR4, CL19, Preto - KF440C19RB12/16",
@@ -285,7 +285,7 @@
      "link": "https://www.kabum.com.br/produto/519527",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -77.2
+     "pct_normal": -81.1
     },
     {
      "titulo": "Memória RAM Kingston Fury Renegade RGB, 16GB, DDR4, 3200MHz, CL16, Preto - KF432C16RB12A/16",
@@ -296,7 +296,7 @@
      "link": "https://www.kabum.com.br/produto/496109",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -79.3
+     "pct_normal": -83.3
     },
     {
      "titulo": "Memória RAM Kingston Fury Beast, RGB, 16GB (2x8GB), 3600MHz, DDR4, CL17, Preto - KF436C17BB2AK2/16",
@@ -307,7 +307,7 @@
      "link": "https://www.kabum.com.br/produto/480539",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -101.1
+     "pct_normal": -105.5
     },
     {
      "titulo": "Memória RAM Husky Impulse, 16GB, 3200MHz, DDR4, CL22, Preto - HRM001163222PT",
@@ -318,7 +318,7 @@
      "link": "https://www.kabum.com.br/produto/922166",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -117.4
+     "pct_normal": -122.2
     },
     {
      "titulo": "Memória RAM Kingston Fury Beast, 16GB, 3600MHz, DDR4, CL18, Preto - KF436C18BB/16",
@@ -329,7 +329,7 @@
      "link": "https://www.kabum.com.br/produto/172372",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -117.4
+     "pct_normal": -122.2
     },
     {
      "titulo": "Memória RAM Kingston Fury Renegade, RGB, 16GB, DDR4, (2x8GB), 3600MHz, CL16, Preto - KF436C16RB2AK2/16",
@@ -340,7 +340,7 @@
      "link": "https://www.kabum.com.br/produto/496117",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -120.7
+     "pct_normal": -125.6
     }
    ]
   },
@@ -351,7 +351,7 @@
    "desconto_min": 10.0,
    "normal": 799.99,
    "menor": 799.99,
-   "total_encontrado": 195,
+   "total_encontrado": 199,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -450,7 +450,8 @@
    "2026-12-16": 489.99,
    "2026-12-17": 449.99,
    "2026-12-18": 449.99,
-   "2026-12-19": 449.99
+   "2026-12-19": 449.99,
+   "2026-12-20": 449.99
   },
   "RAM 16GB DDR4": {
    "2026-12-03": 939.99,
@@ -469,7 +470,8 @@
    "2026-12-16": 799.99,
    "2026-12-17": 699.99,
    "2026-12-18": 350.0,
-   "2026-12-19": 699.99
+   "2026-12-19": 699.99,
+   "2026-12-20": 999.99
   },
   "SSD 500GB": {
    "2026-12-03": 663.99,
@@ -488,7 +490,8 @@
    "2026-12-16": 799.99,
    "2026-12-17": 799.99,
    "2026-12-18": 799.99,
-   "2026-12-19": 799.99
+   "2026-12-19": 799.99,
+   "2026-12-20": 799.99
   }
  }
 }
