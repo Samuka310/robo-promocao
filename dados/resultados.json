@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T10:12-03:00",
+ "atualizado_em": "2026-12-20T14:51-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4489.99,
    "menor": null,
-   "total_encontrado": 128,
+   "total_encontrado": 125,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -19,7 +19,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 449.99,
-   "total_encontrado": 195,
+   "total_encontrado": 192,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -32,17 +32,6 @@
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
      "pct_normal": 0.0
-    },
-    {
-     "titulo": "Memoria Team Group T-Force Vulcan Z, 8GB (1x8GB), DDR4, 3200MHz, C16, Cinza",
-     "preco": 479.99,
-     "loja": "Pichau",
-     "fonte": "Telegram @pichauofertas",
-     "cupom": "",
-     "link": "https://pruuu.me/4ANnj5n",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -6.7
     },
     {
      "titulo": "Memória RAM Lexar 8GB, 3200MHz, DDR4, CL22, Preto - LD4AU008G-B3200GSST",
@@ -174,7 +163,7 @@
    "desconto_min": 10.0,
    "normal": 899.99,
    "menor": 999.99,
-   "total_encontrado": 195,
+   "total_encontrado": 192,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -350,10 +339,21 @@
    "teto": 600.0,
    "desconto_min": 10.0,
    "normal": 799.99,
-   "menor": 799.99,
-   "total_encontrado": 195,
+   "menor": 689.99,
+   "total_encontrado": 192,
    "fontes_ok": true,
    "ofertas": [
+    {
+     "titulo": "SSD Mancer Alastore A3, 512GB, M.2 2280, PCIe NVMe, Leitura 3000MB/s, Gravação 2500MB/s",
+     "preco": 689.99,
+     "loja": "Pichau",
+     "fonte": "Telegram @pichauofertas",
+     "cupom": "",
+     "link": "https://pruuu.me/4AXVnfc",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": 13.8
+    },
     {
      "titulo": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 3000 MB/s, Azul - SNV3S/500G",
      "preco": 799.99,
@@ -491,7 +491,7 @@
    "2026-12-17": 799.99,
    "2026-12-18": 799.99,
    "2026-12-19": 799.99,
-   "2026-12-20": 799.99
+   "2026-12-20": 689.99
   }
  }
 }
