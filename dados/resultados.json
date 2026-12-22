@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22T08:17-03:00",
+ "atualizado_em": "2026-12-22T15:04-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4544.99,
    "menor": null,
-   "total_encontrado": 125,
+   "total_encontrado": 113,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -18,10 +18,21 @@
    "teto": 420.0,
    "desconto_min": 10.0,
    "normal": 449.99,
-   "menor": 449.99,
-   "total_encontrado": 191,
+   "menor": 170.0,
+   "total_encontrado": 178,
    "fontes_ok": true,
    "ofertas": [
+    {
+     "titulo": "➡️ Memoria Desk 8GB Ddr4 2666 Brazilpc Bpc2666d4cl19/8g",
+     "preco": 170.0,
+     "loja": "KaBuM",
+     "fonte": "Telegram @promobit",
+     "cupom": "https",
+     "link": "https://ofertou.ai/5PkJ-Kabum",
+     "extra": "",
+     "abaixo_teto": true,
+     "pct_normal": 62.2
+    },
     {
      "titulo": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
      "preco": 449.99,
@@ -163,7 +174,7 @@
    "desconto_min": 10.0,
    "normal": 939.99,
    "menor": 984.99,
-   "total_encontrado": 191,
+   "total_encontrado": 178,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -266,6 +277,17 @@
      "pct_normal": -20.2
     },
     {
+     "titulo": "Memória RAM Husky Impulse, 16GB, 3200MHz, DDR4, CL22, Preto - HRM001163222PT",
+     "preco": 1199.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/922166",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -27.7
+    },
+    {
      "titulo": "Memória RAM PCYes RGB, 16GB, 3200MHz, DDR4, CL16, UDIMM, Branco - PM163200D4WR",
      "preco": 1199.99,
      "loja": "Kabum (vendido por KaBuM!)",
@@ -319,17 +341,6 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -75.5
-    },
-    {
-     "titulo": "Memória RAM Kingston Fury Beast, RGB, 16GB (2x8GB), 3600MHz, DDR4, CL17, Preto - KF436C17BB2AK2/16",
-     "preco": 1849.9,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/480539",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -96.8
     }
    ]
   },
@@ -339,21 +350,10 @@
    "teto": 600.0,
    "desconto_min": 10.0,
    "normal": 799.99,
-   "menor": 689.99,
-   "total_encontrado": 191,
+   "menor": 799.99,
+   "total_encontrado": 178,
    "fontes_ok": true,
    "ofertas": [
-    {
-     "titulo": "SSD Mancer Alastore A3, 512GB, M.2 2280, PCIe NVMe, Leitura 3000MB/s, Gravação 2500MB/s",
-     "preco": 689.99,
-     "loja": "Pichau",
-     "fonte": "Telegram @pichauofertas",
-     "cupom": "",
-     "link": "https://pruuu.me/4AXVnfc",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": 13.8
-    },
     {
      "titulo": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 3000 MB/s, Azul - SNV3S/500G",
      "preco": 799.99,
@@ -454,7 +454,7 @@
    "2026-12-19": 449.99,
    "2026-12-20": 449.99,
    "2026-12-21": 449.99,
-   "2026-12-22": 449.99
+   "2026-12-22": 170.0
   },
   "RAM 16GB DDR4": {
    "2026-12-03": 939.99,
