@@ -1,28 +1,16 @@
 {
- "atualizado_em": "2026-12-21T20:00-03:00",
+ "atualizado_em": "2026-12-22T00:52-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
    "componente": "Placa de vídeo",
    "teto": 4000.0,
    "desconto_min": 10.0,
-   "normal": 4489.99,
-   "menor": 5099.99,
-   "total_encontrado": 129,
+   "normal": 4544.99,
+   "menor": null,
+   "total_encontrado": 126,
    "fontes_ok": true,
-   "ofertas": [
-    {
-     "titulo": "Placa de Vídeo ASRock RX 9060 XT CL 16GO AMD Radeon, 16GB, GDDR6, 128bits, OpenGL 4.6, RDNA 4 - RX9060XT CL 16GO",
-     "preco": 5099.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/779095",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -13.6
-    }
-   ]
+   "ofertas": []
   },
   {
    "peca": "RAM 8GB DDR4",
@@ -31,7 +19,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 449.99,
-   "total_encontrado": 194,
+   "total_encontrado": 192,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -173,9 +161,9 @@
    "componente": "Memória RAM",
    "teto": 850.0,
    "desconto_min": 10.0,
-   "normal": 919.99,
+   "normal": 939.99,
    "menor": 999.99,
-   "total_encontrado": 194,
+   "total_encontrado": 192,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -187,7 +175,7 @@
      "link": "https://www.kabum.com.br/produto/110765",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -8.7
+     "pct_normal": -6.4
     },
     {
      "titulo": "Memória RAM PCYes, 16GB, 2666MHz, DDR4, CL19, UDIMM, Preto - PM162666D4",
@@ -198,7 +186,7 @@
      "link": "https://www.kabum.com.br/produto/1078537",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -8.7
+     "pct_normal": -6.4
     },
     {
      "titulo": "Memória RAM Patriot Viper Elite II, 16GB, 3200MHz, DDR4, CL18, Vermelho e Preto - PVE2416G320C8",
@@ -209,7 +197,7 @@
      "link": "https://www.kabum.com.br/produto/1078362",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -13.0
+     "pct_normal": -10.6
     },
     {
      "titulo": "Memória RAM Corsair Vengeance LPX, 16GB, 2400MHz, DDR4, CL16, Preto - CMK16GX4M1A2400C16",
@@ -220,7 +208,7 @@
      "link": "https://www.kabum.com.br/produto/89621",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -15.2
+     "pct_normal": -12.8
     },
     {
      "titulo": "Memória RAM Husky Impulse, RGB, 16GB, 3200MHz, DDR4, CL22, Preto - HRM002163222RGB",
@@ -231,7 +219,7 @@
      "link": "https://www.kabum.com.br/produto/996479",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -19.6
+     "pct_normal": -17.0
     },
     {
      "titulo": "Memória RAM PCYes RGB, 16GB, 3200MHz, DDR4, CL16, UDIMM, Preto - PM163200D4BR",
@@ -242,7 +230,7 @@
      "link": "https://www.kabum.com.br/produto/1078532",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -22.8
+     "pct_normal": -20.2
     },
     {
      "titulo": "Memória RAM Corsair Vengeance LPX 16GB, 2400MHz, DDR4, CL14, Preto - CMK16GX4M1A2400C14",
@@ -253,7 +241,7 @@
      "link": "https://www.kabum.com.br/produto/89620",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -22.8
+     "pct_normal": -20.2
     },
     {
      "titulo": "Memória RAM PCYes RGB, 16GB, 3200MHz, DDR4, CL16, UDIMM, Branco - PM163200D4WR",
@@ -264,7 +252,7 @@
      "link": "https://www.kabum.com.br/produto/1078536",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -30.4
+     "pct_normal": -27.7
     },
     {
      "titulo": "Memória RAM Corsair Vengeance RGB PRO SL, 16GB (2x8GB), 3200MHz, DDR4, CL16, Preto - CMH16GX4M2E3200C16",
@@ -275,7 +263,7 @@
      "link": "https://www.kabum.com.br/produto/382752",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -73.9
+     "pct_normal": -70.2
     },
     {
      "titulo": "Memória RAM Kingston Fury Renegade, 16GB, 4000MHz, DDR4, CL19, Preto - KF440C19RB12/16",
@@ -286,7 +274,7 @@
      "link": "https://www.kabum.com.br/produto/519527",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -77.2
+     "pct_normal": -73.4
     },
     {
      "titulo": "Memória RAM Kingston Fury Renegade RGB, 16GB, DDR4, 3200MHz, CL16, Preto - KF432C16RB12A/16",
@@ -297,7 +285,7 @@
      "link": "https://www.kabum.com.br/produto/496109",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -79.3
+     "pct_normal": -75.5
     },
     {
      "titulo": "Memória RAM Kingston Fury Beast, RGB, 16GB (2x8GB), 3600MHz, DDR4, CL17, Preto - KF436C17BB2AK2/16",
@@ -308,7 +296,7 @@
      "link": "https://www.kabum.com.br/produto/480539",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -101.1
+     "pct_normal": -96.8
     },
     {
      "titulo": "Memória RAM Husky Impulse, 16GB, 3200MHz, DDR4, CL22, Preto - HRM001163222PT",
@@ -319,7 +307,7 @@
      "link": "https://www.kabum.com.br/produto/922166",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -117.4
+     "pct_normal": -112.8
     },
     {
      "titulo": "Memória RAM Kingston Fury Beast, 16GB, 3600MHz, DDR4, CL18, Preto - KF436C18BB/16",
@@ -330,7 +318,7 @@
      "link": "https://www.kabum.com.br/produto/172372",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -117.4
+     "pct_normal": -112.8
     },
     {
      "titulo": "Memória RAM Kingston Fury Renegade, RGB, 16GB, DDR4, (2x8GB), 3600MHz, CL16, Preto - KF436C16RB2AK2/16",
@@ -341,7 +329,7 @@
      "link": "https://www.kabum.com.br/produto/496117",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -120.7
+     "pct_normal": -116.0
     }
    ]
   },
@@ -352,7 +340,7 @@
    "desconto_min": 10.0,
    "normal": 799.99,
    "menor": 689.99,
-   "total_encontrado": 194,
+   "total_encontrado": 192,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -465,7 +453,8 @@
    "2026-12-18": 449.99,
    "2026-12-19": 449.99,
    "2026-12-20": 449.99,
-   "2026-12-21": 449.99
+   "2026-12-21": 449.99,
+   "2026-12-22": 449.99
   },
   "RAM 16GB DDR4": {
    "2026-12-03": 939.99,
@@ -486,7 +475,8 @@
    "2026-12-18": 350.0,
    "2026-12-19": 699.99,
    "2026-12-20": 999.99,
-   "2026-12-21": 999.99
+   "2026-12-21": 999.99,
+   "2026-12-22": 999.99
   },
   "SSD 500GB": {
    "2026-12-03": 663.99,
@@ -507,7 +497,8 @@
    "2026-12-18": 799.99,
    "2026-12-19": 799.99,
    "2026-12-20": 689.99,
-   "2026-12-21": 689.99
+   "2026-12-21": 689.99,
+   "2026-12-22": 689.99
   }
  }
 }
