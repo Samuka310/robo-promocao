@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T07:35-03:00",
+ "atualizado_em": "2026-12-23T14:35-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -7,10 +7,22 @@
    "teto": 4000.0,
    "desconto_min": 10.0,
    "normal": 4544.99,
-   "menor": null,
-   "total_encontrado": 116,
+   "menor": 3999.99,
+   "total_encontrado": 112,
    "fontes_ok": true,
-   "ofertas": []
+   "ofertas": [
+    {
+     "titulo": "Placa de Vídeo PowerColor RX 9060 XT Reaper AMD Radeon, 16GB, GDDR6, 128bits, OpenGL 4.6, RDNA 4 - RX9060XT 16G-A",
+     "preco": 3999.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/871958",
+     "extra": "",
+     "abaixo_teto": true,
+     "pct_normal": 12.0
+    }
+   ]
   },
   {
    "peca": "RAM 8GB DDR4",
@@ -19,7 +31,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 399.99,
-   "total_encontrado": 182,
+   "total_encontrado": 177,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -46,14 +58,14 @@
     },
     {
      "titulo": "Memória RAM PCYes, 8GB, 3200MHz, DDR4, CL22, UDIMM, Preto - PM083200D4",
-     "preco": 599.99,
+     "preco": 588.99,
      "loja": "Kabum (vendido por KaBuM!)",
      "fonte": "Kabum",
      "cupom": "",
      "link": "https://www.kabum.com.br/produto/1078534",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -33.3
+     "pct_normal": -30.9
     },
     {
      "titulo": "Memória RAM Gamer Rise Mode Aura, ARGB, 8GB, 3200MHz, DDR4, CL19, Preto - RM-D4AB-8G-3200ARGB",
@@ -174,7 +186,7 @@
    "desconto_min": 10.0,
    "normal": 939.99,
    "menor": 954.99,
-   "total_encontrado": 182,
+   "total_encontrado": 177,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -299,6 +311,17 @@
      "pct_normal": -27.7
     },
     {
+     "titulo": "Memória RAM Kingston Fury Beast, 16GB, 3200MHz, DDR4, CL16, Preto - KF432C16BB1/16",
+     "preco": 1499.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/172366",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -59.6
+    },
+    {
      "titulo": "Memória Xpg Spectrix D35g RGB, 16GB, 1x16GB, 3200mhz, DDR4, Preto",
      "preco": 1504.99,
      "loja": "Kabum (vendido por TERABYTE)",
@@ -330,17 +353,6 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -73.4
-    },
-    {
-     "titulo": "Memória RAM Kingston Fury Renegade RGB, 16GB, DDR4, 3200MHz, CL16, Preto - KF432C16RB12A/16",
-     "preco": 1649.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/496109",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -75.5
     }
    ]
   },
@@ -351,7 +363,7 @@
    "desconto_min": 10.0,
    "normal": 744.99,
    "menor": 799.99,
-   "total_encontrado": 182,
+   "total_encontrado": 177,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -432,7 +444,8 @@
    "2026-12-17": 4459.99,
    "2026-12-18": 3313.0,
    "2026-12-19": 4489.99,
-   "2026-12-21": 5099.99
+   "2026-12-21": 5099.99,
+   "2026-12-23": 3999.99
   },
   "RAM 8GB DDR4": {
    "2026-12-03": 449.99,
