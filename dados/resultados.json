@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T00:19-03:00",
+ "atualizado_em": "2026-12-23T07:35-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4544.99,
    "menor": null,
-   "total_encontrado": 106,
+   "total_encontrado": 116,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -18,21 +18,10 @@
    "teto": 420.0,
    "desconto_min": 10.0,
    "normal": 449.99,
-   "menor": 170.0,
-   "total_encontrado": 172,
+   "menor": 399.99,
+   "total_encontrado": 182,
    "fontes_ok": true,
    "ofertas": [
-    {
-     "titulo": "➡️ Memoria Desk 8GB Ddr4 2666 Brazilpc Bpc2666d4cl19/8g",
-     "preco": 170.0,
-     "loja": "KaBuM",
-     "fonte": "Telegram @promobit",
-     "cupom": "https",
-     "link": "https://ofertou.ai/5PkJ-Kabum",
-     "extra": "",
-     "abaixo_teto": true,
-     "pct_normal": 62.2
-    },
     {
      "titulo": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
      "preco": 399.99,
@@ -185,7 +174,7 @@
    "desconto_min": 10.0,
    "normal": 939.99,
    "menor": 954.99,
-   "total_encontrado": 172,
+   "total_encontrado": 182,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -362,7 +351,7 @@
    "desconto_min": 10.0,
    "normal": 744.99,
    "menor": 799.99,
-   "total_encontrado": 172,
+   "total_encontrado": 182,
    "fontes_ok": true,
    "ofertas": [
     {
