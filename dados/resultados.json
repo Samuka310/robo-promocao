@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T14:35-03:00",
+ "atualizado_em": "2026-12-23T19:12-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -7,22 +7,10 @@
    "teto": 4000.0,
    "desconto_min": 10.0,
    "normal": 4544.99,
-   "menor": 3999.99,
-   "total_encontrado": 112,
+   "menor": null,
+   "total_encontrado": 117,
    "fontes_ok": true,
-   "ofertas": [
-    {
-     "titulo": "Placa de Vídeo PowerColor RX 9060 XT Reaper AMD Radeon, 16GB, GDDR6, 128bits, OpenGL 4.6, RDNA 4 - RX9060XT 16G-A",
-     "preco": 3999.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/871958",
-     "extra": "",
-     "abaixo_teto": true,
-     "pct_normal": 12.0
-    }
-   ]
+   "ofertas": []
   },
   {
    "peca": "RAM 8GB DDR4",
@@ -31,7 +19,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 399.99,
-   "total_encontrado": 177,
+   "total_encontrado": 183,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -186,7 +174,7 @@
    "desconto_min": 10.0,
    "normal": 939.99,
    "menor": 954.99,
-   "total_encontrado": 177,
+   "total_encontrado": 183,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -267,17 +255,6 @@
      "pct_normal": -17.0
     },
     {
-     "titulo": "Memória RAM PCYes RGB, 16GB, 3200MHz, DDR4, CL16, UDIMM, Preto - PM163200D4BR",
-     "preco": 1129.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/1078532",
-     "extra": "Oferta relâmpago",
-     "abaixo_teto": false,
-     "pct_normal": -20.2
-    },
-    {
      "titulo": "Memória RAM Corsair Vengeance LPX 16GB, 2400MHz, DDR4, CL14, Preto - CMK16GX4M1A2400C14",
      "preco": 1129.99,
      "loja": "Kabum (vendido por KaBuM!)",
@@ -287,6 +264,17 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -20.2
+    },
+    {
+     "titulo": "Memória RAM PCYes RGB, 16GB, 3200MHz, DDR4, CL16, UDIMM, Preto - PM163200D4BR",
+     "preco": 1179.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/1078532",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -25.5
     },
     {
      "titulo": "Memória RAM Husky Impulse, 16GB, 3200MHz, DDR4, CL22, Preto - HRM001163222PT",
@@ -363,7 +351,7 @@
    "desconto_min": 10.0,
    "normal": 744.99,
    "menor": 799.99,
-   "total_encontrado": 177,
+   "total_encontrado": 183,
    "fontes_ok": true,
    "ofertas": [
     {
