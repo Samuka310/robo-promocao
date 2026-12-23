@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22T20:01-03:00",
+ "atualizado_em": "2026-12-23T00:19-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4544.99,
    "menor": null,
-   "total_encontrado": 109,
+   "total_encontrado": 106,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -19,7 +19,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 170.0,
-   "total_encontrado": 175,
+   "total_encontrado": 172,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -185,7 +185,7 @@
    "desconto_min": 10.0,
    "normal": 939.99,
    "menor": 954.99,
-   "total_encontrado": 175,
+   "total_encontrado": 172,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -360,9 +360,9 @@
    "componente": "SSD",
    "teto": 600.0,
    "desconto_min": 10.0,
-   "normal": 799.99,
+   "normal": 744.99,
    "menor": 799.99,
-   "total_encontrado": 175,
+   "total_encontrado": 172,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -374,7 +374,7 @@
      "link": "https://www.kabum.com.br/produto/621161",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": 0.0
+     "pct_normal": -7.4
     },
     {
      "titulo": "SSD SanDisk 320, 500GB, 2.5\", SATA III, Leitura: 545 MB/s, Preto - SDSS31500GBB-000G0",
@@ -385,7 +385,7 @@
      "link": "https://www.kabum.com.br/produto/1038206",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -7.5
+     "pct_normal": -15.4
     },
     {
      "titulo": "SSD SanDisk SN3000, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 4100 MB/s - WDS500G4G0E",
@@ -396,7 +396,7 @@
      "link": "https://www.kabum.com.br/produto/679873",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -12.5
+     "pct_normal": -20.8
     },
     {
      "titulo": "SSD SATA III SanDisk 500GB 520, Preto - SDSS51500GAB-000G0",
@@ -407,7 +407,7 @@
      "link": "https://www.kabum.com.br/produto/1038209",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -16.3
+     "pct_normal": -24.8
     },
     {
      "titulo": "SSD SanDisk Optimus GX 7100, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 6800 MB/s, Gravação: 5800 MB/s - SDSP71500GAN-000E0",
@@ -418,7 +418,7 @@
      "link": "https://www.kabum.com.br/produto/1003574",
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
-     "pct_normal": -18.8
+     "pct_normal": -27.5
     }
    ]
   }
@@ -465,7 +465,8 @@
    "2026-12-19": 449.99,
    "2026-12-20": 449.99,
    "2026-12-21": 449.99,
-   "2026-12-22": 170.0
+   "2026-12-22": 170.0,
+   "2026-12-23": 170.0
   },
   "RAM 16GB DDR4": {
    "2026-12-03": 939.99,
@@ -487,7 +488,8 @@
    "2026-12-19": 699.99,
    "2026-12-20": 999.99,
    "2026-12-21": 999.99,
-   "2026-12-22": 954.99
+   "2026-12-22": 954.99,
+   "2026-12-23": 954.99
   },
   "SSD 500GB": {
    "2026-12-03": 663.99,
@@ -509,7 +511,8 @@
    "2026-12-19": 799.99,
    "2026-12-20": 689.99,
    "2026-12-21": 689.99,
-   "2026-12-22": 689.99
+   "2026-12-22": 689.99,
+   "2026-12-23": 799.99
   }
  }
 }
