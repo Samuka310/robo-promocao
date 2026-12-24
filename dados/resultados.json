@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T19:12-03:00",
+ "atualizado_em": "2026-12-23T23:47-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4544.99,
    "menor": null,
-   "total_encontrado": 117,
+   "total_encontrado": 115,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -18,21 +18,10 @@
    "teto": 420.0,
    "desconto_min": 10.0,
    "normal": 449.99,
-   "menor": 399.99,
-   "total_encontrado": 183,
+   "menor": 489.99,
+   "total_encontrado": 181,
    "fontes_ok": true,
    "ofertas": [
-    {
-     "titulo": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
-     "preco": 399.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/922165",
-     "extra": "Oferta relâmpago",
-     "abaixo_teto": true,
-     "pct_normal": 11.1
-    },
     {
      "titulo": "Memória RAM Lexar 8GB, 3200MHz, DDR4, CL22, Preto - LD4AU008G-B3200GSST",
      "preco": 489.99,
@@ -164,6 +153,17 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -102.2
+    },
+    {
+     "titulo": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
+     "preco": 1099.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/922165",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -144.4
     }
    ]
   },
@@ -174,7 +174,7 @@
    "desconto_min": 10.0,
    "normal": 939.99,
    "menor": 954.99,
-   "total_encontrado": 183,
+   "total_encontrado": 181,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -351,7 +351,7 @@
    "desconto_min": 10.0,
    "normal": 744.99,
    "menor": 799.99,
-   "total_encontrado": 183,
+   "total_encontrado": 181,
    "fontes_ok": true,
    "ofertas": [
     {
