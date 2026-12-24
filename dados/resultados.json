@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T06:32-03:00",
+ "atualizado_em": "2026-12-24T13:52-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4489.99,
    "menor": null,
-   "total_encontrado": 119,
+   "total_encontrado": 122,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -19,7 +19,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 489.99,
-   "total_encontrado": 185,
+   "total_encontrado": 188,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -54,6 +54,17 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -37.8
+    },
+    {
+     "titulo": "Memória RAM Gamer Rise Mode Aura, ARGB, 8GB, 3200MHz, DDR4, CL19, Branco - RM-D4AW-8G-3200ARGB",
+     "preco": 624.99,
+     "loja": "Kabum (vendido por TERABYTE)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/909006",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -38.9
     },
     {
      "titulo": "Memória RAM Adata XPG, 8GB, 2666MHz, DDR4, CL19, Verde - AD4U26668G19-SGN",
@@ -174,7 +185,7 @@
    "desconto_min": 10.0,
    "normal": 939.99,
    "menor": 954.99,
-   "total_encontrado": 185,
+   "total_encontrado": 188,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -211,6 +222,17 @@
      "pct_normal": -6.4
     },
     {
+     "titulo": "Memória Ddr4 Spectrum Blitz, 16gb, 3200mhz, Preto, St-rm-bz16g32c16wd4",
+     "preco": 1019.99,
+     "loja": "Kabum (vendido por TERABYTE)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/1062776",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -8.5
+    },
+    {
      "titulo": "Memória RAM Patriot Viper Elite II, 16GB, 3200MHz, DDR4, CL18, Vermelho e Preto - PVE2416G320C8",
      "preco": 1039.99,
      "loja": "Kabum (vendido por KaBuM!)",
@@ -220,17 +242,6 @@
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
      "pct_normal": -10.6
-    },
-    {
-     "titulo": "Memória Ddr4 Spectrum Blitz, 16gb, 3200mhz, Preto, St-rm-bz16g32c16wd4",
-     "preco": 1044.99,
-     "loja": "Kabum (vendido por TERABYTE)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/1062776",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -11.2
     },
     {
      "titulo": "Memória RAM Corsair Vengeance LPX, 16GB, 2400MHz, DDR4, CL16, Preto - CMK16GX4M1A2400C16",
@@ -255,6 +266,17 @@
      "pct_normal": -17.0
     },
     {
+     "titulo": "Memória RAM PCYes RGB, 16GB, 3200MHz, DDR4, CL16, UDIMM, Preto - PM163200D4BR",
+     "preco": 1129.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/1078532",
+     "extra": "Oferta relâmpago",
+     "abaixo_teto": false,
+     "pct_normal": -20.2
+    },
+    {
      "titulo": "Memória RAM Corsair Vengeance LPX 16GB, 2400MHz, DDR4, CL14, Preto - CMK16GX4M1A2400C14",
      "preco": 1129.99,
      "loja": "Kabum (vendido por KaBuM!)",
@@ -264,17 +286,6 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -20.2
-    },
-    {
-     "titulo": "Memória RAM PCYes RGB, 16GB, 3200MHz, DDR4, CL16, UDIMM, Preto - PM163200D4BR",
-     "preco": 1179.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/1078532",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -25.5
     },
     {
      "titulo": "Memória RAM Husky Impulse, 16GB, 3200MHz, DDR4, CL22, Preto - HRM001163222PT",
@@ -351,7 +362,7 @@
    "desconto_min": 10.0,
    "normal": 799.99,
    "menor": 799.99,
-   "total_encontrado": 185,
+   "total_encontrado": 188,
    "fontes_ok": true,
    "ofertas": [
     {
