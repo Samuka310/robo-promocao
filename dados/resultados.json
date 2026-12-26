@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T05:30-03:00",
+ "atualizado_em": "2026-12-26T12:14-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4489.99,
    "menor": null,
-   "total_encontrado": 110,
+   "total_encontrado": 106,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -19,7 +19,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 489.99,
-   "total_encontrado": 176,
+   "total_encontrado": 172,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -184,21 +184,10 @@
    "teto": 850.0,
    "desconto_min": 10.0,
    "normal": 954.99,
-   "menor": 954.99,
-   "total_encontrado": 176,
+   "menor": 999.99,
+   "total_encontrado": 172,
    "fontes_ok": true,
    "ofertas": [
-    {
-     "titulo": "Memória Ddr4 Rise Mode Z, 16gb, 3200mhz, Preto, Rm-d4-16g-3200z",
-     "preco": 954.99,
-     "loja": "Kabum (vendido por TERABYTE)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/460652",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": 0.0
-    },
     {
      "titulo": "Memória RAM Corsair Vengeance LPX 16GB 3000Mhz DDR4 C16 Black - CMK16GX4M1D3000C16",
      "preco": 999.99,
@@ -352,6 +341,17 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -72.8
+    },
+    {
+     "titulo": "Memória RAM Kingston Fury Beast, RGB, 16GB (2x8GB), 3600MHz, DDR4, CL17, Preto - KF436C17BB2AK2/16",
+     "preco": 1849.9,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/480539",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -93.7
     }
    ]
   },
@@ -362,7 +362,7 @@
    "desconto_min": 10.0,
    "normal": 799.99,
    "menor": 799.99,
-   "total_encontrado": 176,
+   "total_encontrado": 172,
    "fontes_ok": true,
    "ofertas": [
     {
