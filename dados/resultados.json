@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T16:30-03:00",
+ "atualizado_em": "2026-12-26T20:00-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4489.99,
    "menor": null,
-   "total_encontrado": 95,
+   "total_encontrado": 97,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -19,7 +19,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 489.99,
-   "total_encontrado": 161,
+   "total_encontrado": 163,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -185,7 +185,7 @@
    "desconto_min": 10.0,
    "normal": 954.99,
    "menor": 999.99,
-   "total_encontrado": 161,
+   "total_encontrado": 163,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -362,7 +362,7 @@
    "desconto_min": 10.0,
    "normal": 799.99,
    "menor": 799.99,
-   "total_encontrado": 161,
+   "total_encontrado": 163,
    "fontes_ok": true,
    "ofertas": [
     {
