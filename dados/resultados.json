@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T05:04-03:00",
+ "atualizado_em": "2026-12-28T15:58-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4489.99,
    "menor": null,
-   "total_encontrado": 122,
+   "total_encontrado": 126,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -18,10 +18,21 @@
    "teto": 420.0,
    "desconto_min": 10.0,
    "normal": 449.99,
-   "menor": 489.99,
-   "total_encontrado": 188,
+   "menor": 399.99,
+   "total_encontrado": 191,
    "fontes_ok": true,
    "ofertas": [
+    {
+     "titulo": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
+     "preco": 399.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/922165",
+     "extra": "Oferta relâmpago",
+     "abaixo_teto": true,
+     "pct_normal": 11.1
+    },
     {
      "titulo": "Memória RAM Lexar 8GB, 3200MHz, DDR4, CL22, Preto - LD4AU008G-B3200GSST",
      "preco": 489.99,
@@ -46,25 +57,25 @@
     },
     {
      "titulo": "Memória RAM Gamer Rise Mode Aura, ARGB, 8GB, 3200MHz, DDR4, CL19, Preto - RM-D4AB-8G-3200ARGB",
-     "preco": 619.99,
+     "preco": 589.99,
      "loja": "Kabum (vendido por TERABYTE)",
      "fonte": "Kabum",
      "cupom": "",
      "link": "https://www.kabum.com.br/produto/908997",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -37.8
+     "pct_normal": -31.1
     },
     {
      "titulo": "Memória RAM Gamer Rise Mode Aura, ARGB, 8GB, 3200MHz, DDR4, CL19, Branco - RM-D4AW-8G-3200ARGB",
-     "preco": 624.99,
+     "preco": 594.99,
      "loja": "Kabum (vendido por TERABYTE)",
      "fonte": "Kabum",
      "cupom": "",
      "link": "https://www.kabum.com.br/produto/909006",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -38.9
+     "pct_normal": -32.2
     },
     {
      "titulo": "Memória RAM Adata XPG, 8GB, 2666MHz, DDR4, CL19, Verde - AD4U26668G19-SGN",
@@ -144,6 +155,17 @@
      "pct_normal": -77.8
     },
     {
+     "titulo": "Memória RAM Corsair Vengeance RGB Pro, 8GB, 3200MHz, DDR4, CL16, Preta - CMW8GX4M1E3200C16",
+     "preco": 799.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/229177",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -77.8
+    },
+    {
      "titulo": "Memória RAM Kingston Fury Beast, RGB, 8GB, 3600MHz, DDR4, CL17, Preto - KF436C17BB2A/8",
      "preco": 879.9,
      "loja": "Kabum (vendido por KaBuM!)",
@@ -156,25 +178,14 @@
     },
     {
      "titulo": "Memória Ram Kingston Fury Beast RGB, 8GB, DDR4, 3200MHz, Para Desktop/gamers, Kf432c16bb2a/8",
-     "preco": 909.99,
+     "preco": 959.99,
      "loja": "Kabum (vendido por TERABYTE)",
      "fonte": "Kabum",
      "cupom": "",
      "link": "https://www.kabum.com.br/produto/538588",
      "extra": "",
      "abaixo_teto": false,
-     "pct_normal": -102.2
-    },
-    {
-     "titulo": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
-     "preco": 1099.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/922165",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -144.4
+     "pct_normal": -113.3
     }
    ]
   },
@@ -185,7 +196,7 @@
    "desconto_min": 10.0,
    "normal": 954.99,
    "menor": 999.99,
-   "total_encontrado": 188,
+   "total_encontrado": 191,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -211,17 +222,6 @@
      "pct_normal": -4.7
     },
     {
-     "titulo": "Memória Ddr4 Spectrum Blitz, 16gb, 3200mhz, Preto, St-rm-bz16g32c16wd4",
-     "preco": 1019.99,
-     "loja": "Kabum (vendido por TERABYTE)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/1062776",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -6.8
-    },
-    {
      "titulo": "Memória RAM Patriot Viper Elite II, 16GB, 3200MHz, DDR4, CL18, Vermelho e Preto - PVE2416G320C8",
      "preco": 1039.99,
      "loja": "Kabum (vendido por KaBuM!)",
@@ -242,6 +242,17 @@
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
      "pct_normal": -11.0
+    },
+    {
+     "titulo": "Memória Ddr4 Spectrum Blitz, 16gb, 3200mhz, Preto, St-rm-bz16g32c16wd4",
+     "preco": 1089.99,
+     "loja": "Kabum (vendido por TERABYTE)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/1062776",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -14.1
     },
     {
      "titulo": "Memória RAM Husky Impulse, RGB, 16GB, 3200MHz, DDR4, CL22, Preto - HRM002163222RGB",
@@ -362,7 +373,7 @@
    "desconto_min": 10.0,
    "normal": 799.99,
    "menor": 799.99,
-   "total_encontrado": 188,
+   "total_encontrado": 191,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -472,7 +483,7 @@
    "2026-12-25": 489.99,
    "2026-12-26": 489.99,
    "2026-12-27": 489.99,
-   "2026-12-28": 489.99
+   "2026-12-28": 399.99
   },
   "RAM 16GB DDR4": {
    "2026-12-03": 939.99,
