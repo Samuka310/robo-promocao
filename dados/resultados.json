@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T06:49-03:00",
+ "atualizado_em": "2026-12-29T14:38-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4489.99,
    "menor": null,
-   "total_encontrado": 118,
+   "total_encontrado": 117,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -19,7 +19,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 399.99,
-   "total_encontrado": 182,
+   "total_encontrado": 181,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -196,7 +196,7 @@
    "desconto_min": 10.0,
    "normal": 954.99,
    "menor": 999.99,
-   "total_encontrado": 182,
+   "total_encontrado": 181,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -242,6 +242,17 @@
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
      "pct_normal": -11.0
+    },
+    {
+     "titulo": "Memória RAM XPG Gammix D35, 16GB, 3200MHz, DDR4, CL16, Preto - AX4U320016G16A-SBKD35",
+     "preco": 1088.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/474941",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -14.0
     },
     {
      "titulo": "Memória Ddr4 Spectrum Blitz, 16gb, 3200mhz, Preto, St-rm-bz16g32c16wd4",
@@ -310,6 +321,17 @@
      "pct_normal": -25.7
     },
     {
+     "titulo": "Memória RAM Corsair Vengeance LPX 16GB (2x8GB), 2400Mhz, DDR4 CL16 Black - CMK16GX4M2A2400C16",
+     "preco": 1199.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/110769",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -25.7
+    },
+    {
      "titulo": "Memória RAM Corsair Vengeance RGB Pro, 16GB (2x8GB), 2666MHz, DDR4, CL16, Preto - CMW16GX4M2A2666C16",
      "preco": 1326.99,
      "loja": "Kabum (vendido por KaBuM!)",
@@ -321,6 +343,17 @@
      "pct_normal": -39.0
     },
     {
+     "titulo": "Memória RAM Kingston Fury Beast, 16GB, 3200MHz, DDR4, CL16, Preto - KF432C16BB1/16",
+     "preco": 1499.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/172366",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -57.1
+    },
+    {
      "titulo": "Memória RAM Corsair Vengeance RGB PRO SL, 16GB (2x8GB), 3200MHz, DDR4, CL16, Preto - CMH16GX4M2E3200C16",
      "preco": 1599.99,
      "loja": "Kabum (vendido por KaBuM!)",
@@ -330,39 +363,6 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -67.5
-    },
-    {
-     "titulo": "Memória RAM Kingston Fury Renegade, 16GB, 4000MHz, DDR4, CL19, Preto - KF440C19RB12/16",
-     "preco": 1629.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/519527",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -70.7
-    },
-    {
-     "titulo": "Memória RAM Kingston Fury Renegade RGB, 16GB, DDR4, 3200MHz, CL16, Preto - KF432C16RB12A/16",
-     "preco": 1649.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/496109",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -72.8
-    },
-    {
-     "titulo": "Memória RAM Kingston Fury Beast, RGB, 16GB (2x8GB), 3600MHz, DDR4, CL17, Preto - KF436C17BB2AK2/16",
-     "preco": 1849.9,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/480539",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -93.7
     }
    ]
   },
@@ -373,7 +373,7 @@
    "desconto_min": 10.0,
    "normal": 799.99,
    "menor": 799.99,
-   "total_encontrado": 182,
+   "total_encontrado": 181,
    "fontes_ok": true,
    "ofertas": [
     {
