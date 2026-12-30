@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T19:51-03:00",
+ "atualizado_em": "2026-12-30T00:25-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4489.99,
    "menor": null,
-   "total_encontrado": 123,
+   "total_encontrado": 128,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -19,7 +19,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 399.99,
-   "total_encontrado": 187,
+   "total_encontrado": 192,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -196,7 +196,7 @@
    "desconto_min": 10.0,
    "normal": 954.99,
    "menor": 999.99,
-   "total_encontrado": 187,
+   "total_encontrado": 192,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -299,17 +299,6 @@
      "pct_normal": -25.7
     },
     {
-     "titulo": "Memória RAM Corsair Vengeance LPX 16GB (2x8GB), 2400Mhz, DDR4 CL16 Black - CMK16GX4M2A2400C16",
-     "preco": 1199.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/110769",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -25.7
-    },
-    {
      "titulo": "Memória RAM Corsair Vengeance RGB Pro, 16GB (2x8GB), 2666MHz, DDR4, CL16, Preto - CMW16GX4M2A2666C16",
      "preco": 1326.99,
      "loja": "Kabum (vendido por KaBuM!)",
@@ -363,6 +352,17 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -72.8
+    },
+    {
+     "titulo": "Memória RAM Kingston Fury Beast, RGB, 16GB (2x8GB), 3600MHz, DDR4, CL17, Preto - KF436C17BB2AK2/16",
+     "preco": 1849.9,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/480539",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -93.7
     }
    ]
   },
@@ -373,7 +373,7 @@
    "desconto_min": 10.0,
    "normal": 799.99,
    "menor": 799.99,
-   "total_encontrado": 187,
+   "total_encontrado": 192,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -484,7 +484,8 @@
    "2026-12-26": 489.99,
    "2026-12-27": 489.99,
    "2026-12-28": 399.99,
-   "2026-12-29": 399.99
+   "2026-12-29": 399.99,
+   "2026-12-30": 399.99
   },
   "RAM 16GB DDR4": {
    "2026-12-03": 939.99,
@@ -513,7 +514,8 @@
    "2026-12-26": 954.99,
    "2026-12-27": 999.99,
    "2026-12-28": 999.99,
-   "2026-12-29": 999.99
+   "2026-12-29": 999.99,
+   "2026-12-30": 999.99
   },
   "SSD 500GB": {
    "2026-12-03": 663.99,
@@ -542,7 +544,8 @@
    "2026-12-26": 799.99,
    "2026-12-27": 799.99,
    "2026-12-28": 799.99,
-   "2026-12-29": 799.99
+   "2026-12-29": 799.99,
+   "2026-12-30": 799.99
   }
  }
 }
