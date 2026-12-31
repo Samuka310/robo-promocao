@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T21:03-03:00",
+ "atualizado_em": "2026-12-31T03:12-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4489.99,
    "menor": null,
-   "total_encontrado": 128,
+   "total_encontrado": 126,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -18,21 +18,10 @@
    "teto": 420.0,
    "desconto_min": 10.0,
    "normal": 449.99,
-   "menor": 399.99,
-   "total_encontrado": 192,
+   "menor": 489.99,
+   "total_encontrado": 190,
    "fontes_ok": true,
    "ofertas": [
-    {
-     "titulo": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
-     "preco": 399.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/922165",
-     "extra": "Oferta relâmpago",
-     "abaixo_teto": true,
-     "pct_normal": 11.1
-    },
     {
      "titulo": "Memória RAM Lexar 8GB, 3200MHz, DDR4, CL22, Preto - LD4AU008G-B3200GSST",
      "preco": 489.99,
@@ -186,6 +175,17 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -112.2
+    },
+    {
+     "titulo": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
+     "preco": 1099.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/922165",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -144.4
     }
    ]
   },
@@ -196,7 +196,7 @@
    "desconto_min": 10.0,
    "normal": 954.99,
    "menor": 999.99,
-   "total_encontrado": 192,
+   "total_encontrado": 190,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -373,7 +373,7 @@
    "desconto_min": 10.0,
    "normal": 799.99,
    "menor": 799.99,
-   "total_encontrado": 192,
+   "total_encontrado": 190,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -485,7 +485,8 @@
    "2026-12-27": 489.99,
    "2026-12-28": 399.99,
    "2026-12-29": 399.99,
-   "2026-12-30": 399.99
+   "2026-12-30": 399.99,
+   "2026-12-31": 489.99
   },
   "RAM 16GB DDR4": {
    "2026-12-03": 939.99,
@@ -515,7 +516,8 @@
    "2026-12-27": 999.99,
    "2026-12-28": 999.99,
    "2026-12-29": 999.99,
-   "2026-12-30": 999.99
+   "2026-12-30": 999.99,
+   "2026-12-31": 999.99
   },
   "SSD 500GB": {
    "2026-12-03": 663.99,
@@ -545,7 +547,8 @@
    "2026-12-27": 799.99,
    "2026-12-28": 799.99,
    "2026-12-29": 799.99,
-   "2026-12-30": 799.99
+   "2026-12-30": 799.99,
+   "2026-12-31": 799.99
   }
  }
 }
