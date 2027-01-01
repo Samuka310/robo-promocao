@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T18:06-03:00",
+ "atualizado_em": "2026-12-31T22:55-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4489.99,
    "menor": null,
-   "total_encontrado": 123,
+   "total_encontrado": 122,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -19,7 +19,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 489.99,
-   "total_encontrado": 187,
+   "total_encontrado": 186,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -196,7 +196,7 @@
    "desconto_min": 10.0,
    "normal": 954.99,
    "menor": 999.99,
-   "total_encontrado": 187,
+   "total_encontrado": 186,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -242,17 +242,6 @@
      "extra": "Oferta relâmpago",
      "abaixo_teto": false,
      "pct_normal": -11.0
-    },
-    {
-     "titulo": "Memória Ddr4 Spectrum Blitz, 16gb, 3200mhz, Preto, St-rm-bz16g32c16wd4",
-     "preco": 1089.99,
-     "loja": "Kabum (vendido por TERABYTE)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/1062776",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -14.1
     },
     {
      "titulo": "Memória RAM Husky Impulse, RGB, 16GB, 3200MHz, DDR4, CL22, Preto - HRM002163222RGB",
@@ -308,6 +297,17 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -25.7
+    },
+    {
+     "titulo": "Memória RAM Corsair Vengeance RGB Pro, 16GB (2x8GB), 2666MHz, DDR4, CL16, Preto - CMW16GX4M2A2666C16",
+     "preco": 1326.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/97099",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -39.0
     },
     {
      "titulo": "Memória RAM Kingston Fury Beast, 16GB, 3200MHz, DDR4, CL16, Preto - KF432C16BB1/16",
@@ -373,7 +373,7 @@
    "desconto_min": 10.0,
    "normal": 799.99,
    "menor": 799.99,
-   "total_encontrado": 187,
+   "total_encontrado": 186,
    "fontes_ok": true,
    "ofertas": [
     {
