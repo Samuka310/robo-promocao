@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T06:36-03:00",
+ "atualizado_em": "2027-01-01T14:44-03:00",
  "pecas": [
   {
    "peca": "RX 9060 XT 16GB",
@@ -8,7 +8,7 @@
    "desconto_min": 10.0,
    "normal": 4489.99,
    "menor": null,
-   "total_encontrado": 128,
+   "total_encontrado": 126,
    "fontes_ok": true,
    "ofertas": []
   },
@@ -19,7 +19,7 @@
    "desconto_min": 10.0,
    "normal": 449.99,
    "menor": 489.99,
-   "total_encontrado": 192,
+   "total_encontrado": 190,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -196,7 +196,7 @@
    "desconto_min": 10.0,
    "normal": 954.99,
    "menor": 999.99,
-   "total_encontrado": 192,
+   "total_encontrado": 190,
    "fontes_ok": true,
    "ofertas": [
     {
@@ -310,17 +310,6 @@
      "pct_normal": -39.0
     },
     {
-     "titulo": "Memória RAM Kingston Fury Beast, 16GB, 3200MHz, DDR4, CL16, Preto - KF432C16BB1/16",
-     "preco": 1499.99,
-     "loja": "Kabum (vendido por KaBuM!)",
-     "fonte": "Kabum",
-     "cupom": "",
-     "link": "https://www.kabum.com.br/produto/172366",
-     "extra": "",
-     "abaixo_teto": false,
-     "pct_normal": -57.1
-    },
-    {
      "titulo": "Memória RAM Corsair Vengeance RGB PRO SL, 16GB (2x8GB), 3200MHz, DDR4, CL16, Preto - CMH16GX4M2E3200C16",
      "preco": 1599.99,
      "loja": "Kabum (vendido por KaBuM!)",
@@ -363,6 +352,17 @@
      "extra": "",
      "abaixo_teto": false,
      "pct_normal": -93.7
+    },
+    {
+     "titulo": "Memória RAM Kingston Fury Beast, 16GB, 3600MHz, DDR4, CL18, Preto - KF436C18BB/16",
+     "preco": 1999.99,
+     "loja": "Kabum (vendido por KaBuM!)",
+     "fonte": "Kabum",
+     "cupom": "",
+     "link": "https://www.kabum.com.br/produto/172372",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": -109.4
     }
    ]
   },
@@ -372,10 +372,21 @@
    "teto": 600.0,
    "desconto_min": 10.0,
    "normal": 799.99,
-   "menor": 799.99,
-   "total_encontrado": 192,
+   "menor": 679.99,
+   "total_encontrado": 190,
    "fontes_ok": true,
    "ofertas": [
+    {
+     "titulo": "PREÇO VÁLIDO SOMENTE DURANTE O PERÍODO DA PROMOÇÃO OU ENQUANTO HOUVEREM UNIDADES PROMOCIONAIS DISPONÍVEIS.",
+     "preco": 679.99,
+     "loja": "Pichau",
+     "fonte": "Telegram @pichauofertas",
+     "cupom": "",
+     "link": "https://pruuu.me/4fYdmK7",
+     "extra": "",
+     "abaixo_teto": false,
+     "pct_normal": 15.0
+    },
     {
      "titulo": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 3000 MB/s, Azul - SNV3S/500G",
      "preco": 799.99,
@@ -551,7 +562,7 @@
    "2026-12-29": 799.99,
    "2026-12-30": 799.99,
    "2026-12-31": 799.99,
-   "2027-01-01": 799.99
+   "2027-01-01": 679.99
   }
  }
 }
